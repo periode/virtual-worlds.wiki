@@ -3,8 +3,8 @@
 ## wiki map
 
 - syllabus
-- [schedule](Schedule.md)
-- [final assignment](FinalAssignment.md)
+- [schedule](Schedule)
+- [final assignment](FinalAssignment)
 - technical resources
 - conceptual resources
 - [class materials](https://drive.google.com/drive/u/1/folders/193r6mn2oLRQKAQEU0hduBzM5Quedqw2t)

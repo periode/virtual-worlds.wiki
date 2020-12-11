@@ -1,4 +1,4 @@
-# schedule
+# outline
 
   - [1 - introduction](#1---introduction)
   - [2 - ways of worldmaking](#2---ways-of-worldmaking)
@@ -35,13 +35,16 @@ __technical__
 
 __homework__
 
-Think of a story from your respective communities: which are the dominant narratives? which are the hidden ones? what are some exhibits that one could show in order to support the hidden narratives?
+get up and running in unity by having a flat plane and a camera that allows you to move around.
+
+- (normal) be able to move up, down, right, left and rotate
+- (extra) add a camera control with the mouse
 
 ## 2 - ways of worldmaking
 
 __prelude__
 
-find three social media accounts, focusing on the same topic but presenting different perspectives on it.
+Think of a story from your respective communities: which are the dominant narratives? which are the hidden ones? what are some exhibits that one could show in order to support the hidden narratives?
 
 __topics__
 
@@ -58,7 +61,10 @@ __technical__
 
 __homework__
 
-the point of the homework should be to focus on gathering images first and foremost (visual literacy), and then on how to put them around in unity, on a flat plane.
+the point of the homework should be to focus on gathering images first and foremost (visual literacy), and then on how to put them around in unity, on a flat plane. the conceptual starting point is the hidden narative
+
+- (normal) add images as sprites, 3d models and sounds
+- (extra) add multiple sounds, pipe them into unity's audio mixer to fine tune a soundscape
 
 ## 3 - environmental storytelling
 
@@ -88,7 +94,7 @@ the point of the homework should be that you think about expressive spaces (spac
 
 __prelude__
 
-tbd
+tbd: should get students to start thinking about interaction as a means of expression
 
 __topics__
 
@@ -104,13 +110,28 @@ __homework__
 
 the point of the homework is to focus on spatial interactivity: movement as a trigger and light/animation as a means of attention/persuasion.
 
-also they would need to come in class the next day with some material for the brainstorming session.
+- (normal) add one trigger to change the lighting of the scene/of an element of the scene. try to be as dramatic as possible.
+- (extra) ??? fade the skybox? have slow and subtle changes?
 
 ## 5 - design approaches
 
 __prelude__
 
-tbd
+pick one area of life and imagine alternatives to and developments from it by using geoff mulgan's tools for creativity. pick at least three tools and write a couple of sentence about the situation that these tools would generate.
+
+tools:
+
+- inversion
+- integration
+- extension
+- differentiation
+- addition
+- substraction
+- translation
+- grafting
+- exaggeration
+
+possible areas of inquiry could include (but are not limited to): urban mobility, international mobility, voting, education, healthcare, leisure, education, sports, socializing, ...
 
 __topics__
 
@@ -118,6 +139,8 @@ As a prelude to next week's project, this session will present ideation and brai
 
 - exercise review
 - presentation of imagination techniques
+  - three horizons for the future
+  - what kind of ancestors?
 - in-class brainstorm session
 
 __technical__
@@ -127,15 +150,16 @@ __technical__
 
 __homework__
 
-the point of the __first__ homework is to come up with an alternative worldview (design exercise), and then to implement it exclusively through UI elements (no other gameobject than a flat plane)
+the point of the __first__ homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it exclusively through UI elements (no other gameobject than a flat plane)
 
-the __second__ homework is to come up with a coherent idea and plan for your final project
+- (normal) use images and texts and buttons
+- (extra) use additional interaction elements (scrollbars, dropdowns, toggles)
 
 ## 6 - idea presentation
 
 __prelude__
 
-tbd
+read "the imaginary crisis". read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project. come ready to present and discuss them in class.
 
 __topics__
 
@@ -150,11 +174,14 @@ __homework__
 
 the point of the homework is to think of _subtle_ interactions, interactions of the gaze. implement some raycasting to change the scene layout or elements based on where the player is looking.
 
+- (normal) one raycasting
+- (extra) ??
+
 ## 7 - procedural rhetoric
 
 __prelude__
 
-tbd
+start laying out the media elements you will need to communicate your virtual worlds, how the organization of the space and how its responsiveness could contribute to the worldbuilding. 
 
 __topics__
 
@@ -168,6 +195,9 @@ __technical__
 __homework__
 
 the point of the homework is to highlight _distributed agency_, how some items might connect to others. we might also want to explore the concept and possibilities of _emergence_.
+
+- (normal) have objects communicate to one another
+- (extra) ??? something like the boids in nature of code?
 
 ## 8 - network embrace
 
@@ -186,13 +216,13 @@ __technical__
 
 __homework__
 
-do at least two rounds of user testing, either by sending your project to a classmate and having them fill a form, or by having them zoom with you and experience your world live.
+do at least two rounds of user testing, with someone from the other section. you can either arrange a zoom or talk about it over google docs.
 
 ## 9 - framing and presenting
 
 __prelude__
 
-find a website and explain how its layout conveys a story
+find a website and explain how its layout conveys a story (note: provide a list?)
 
 __topics__
 
@@ -208,6 +238,10 @@ __homework__
 layout a simple `itch.io` page for your build. think of which elements you can re-use from your 3D world to put them on the 2D space of a webpage, in order to keep it all as coherent as possible.
 
 ## 10 - testing and feedback
+
+__prelude__
+
+none
 
 This session will be dedicated to presenting and testing your projects to your classmates, incorporating feedback and perspectives into your virtual space, including open office hours.
 
