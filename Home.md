@@ -2,12 +2,12 @@
 
 ## wiki map
 
-- syllabus
+- [syllabus](https://github.com/periode/virtual-worlds/blob/main/resources/syllabus.md)
 - [schedule](Schedule)
-- [final assignment](FinalAssignment)
-- technical resources
-- conceptual resources
-- [class materials](https://drive.google.com/drive/u/1/folders/193r6mn2oLRQKAQEU0hduBzM5Quedqw2t)
+- [final project](FinalProject)
+- [technical resources](TechnicalResources)
+- [conceptual resources](ConceptualResources)
+- [class assets](https://drive.google.com/drive/u/1/folders/193r6mn2oLRQKAQEU0hduBzM5Quedqw2t)
 
 ## questions, help and office hours
 
@@ -15,7 +15,9 @@ all technical questions should preferably be asked on [discourse](https://discou
 
 all other questions (practical, conceptual, assignments, etc.) should preferably be asked on [discord](https://discord.com/channels/722180563301302292/722193011425017866), on the `#virtual-worlds` channel.
 
-as for office hours, there will be both *drop-in* and *booking* slots every day.
+as for office hours, Pierre holds them everyday from 2:00pm to 3:30pm, and you can book them on the [appointment page](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg).
+
+james will hold office hours on __TBC__
 
 if all else fails, email is always there:
 

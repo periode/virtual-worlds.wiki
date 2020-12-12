@@ -18,7 +18,9 @@
 
 __prelude__
 
-- invisible cities - read a couple, pick one, write down why you liked it.
+- invisible cities - read a couple, pick one, write down why you liked it, highlighting the *main idea* of the city, and how it's concretely manifested (in its architecture, practices, location, social groups, etc.).
+
+[link to discourse topic]()
 
 __topics__
 
@@ -46,13 +48,15 @@ __prelude__
 
 Think of a story from your respective communities: which are the dominant narratives? which are the hidden ones? what are some exhibits that one could show in order to support the hidden narratives?
 
+[link to discourse topic]()
+
 __topics__
 
 This session will introduce the concepts of worldmaking, fiction and diction. By exploring the difference between poetics and aesthetics, we will develop a better grasp of how form and content can give birth to meaning in spoken, written and visual media.
 
 - worldmaking
 - fiction vs. diction
-- literacies (visual, textual, procedural)
+- literacies (visual, textual)
 
 __technical__
 
@@ -74,9 +78,16 @@ find a random place on google maps (e.g. [https://random-ize.com/random-map/](ht
 
 - imagine that something crucial in a group of people's lives happened here, but all traces of it have been cleaned up. describe what happened, what was cleaned up, and describe what new elements could be added/built in order to highlight this past story.
 
+[link to discourse topic]()
+
 __topics__
 
 This session will focus on how spatial design can act as a communicative tools, building from techniques of level design, environmental storytelling and emergent narratives. We will examine how physical structures, objects, negative space, scale and lighting can express both emotions and histories.
+
+- environmental storytelling
+- psychogeography
+- images of the city
+- scenography
 
 __technical__
 
@@ -94,11 +105,17 @@ the point of the homework should be that you think about expressive spaces (spac
 
 __prelude__
 
-tbd: should get students to start thinking about interaction as a means of expression
+think of a time you've interacted in a museum. What kind of interaction was it? With what? How did it contribute to your visit and experience? If the interaction was limited, can you think of an interaction which would have improved the visit?
+
+[link to discourse topic]()
 
 __topics__
 
 Building on the previous day, this session will survey how spaces communicate concepts in the traditions of installation art, exhibition design and architecture. This will provide us with a more theoretical and historical overview of attempts at manifesting ideas through constructions. A special emphasis will be on the interactive components of these works.
+
+- augmented reality
+- implicit and explicit interactions
+- poetics of interactions
 
 __technical__
 
@@ -121,26 +138,29 @@ pick one area of life and imagine alternatives to and developments from it by us
 
 tools:
 
-- inversion
-- integration
-- extension
-- differentiation
-- addition
-- substraction
-- translation
-- grafting
-- exaggeration
+- *inversion* (invert a relationship between actors)
+- *integration* (integrate other areas into your area)
+- *extension* (extend the domain of your area to other actors, other areas, other times, etc.)
+- *differentiation* (separate your are into sub-areas, for different moments, different groups, different places, etc.)
+- *addition* (add one aspect, such as a technology, a belief, a group, which would change the dynamic of your area)
+- *substraction* (add one aspect, such as a technology, a belief, a group, which would change the dynamic of your area)
+- *translation* (apply the characteristics of your area to another area, and think of how both of these areas could change as a result)
+- *grafting* (include an aspect of an area into your area)
+- *exaggeration* (dramatically change one aspect of your area, making something completely dominant, or completely disappear)
 
-possible areas of inquiry could include (but are not limited to): urban mobility, international mobility, voting, education, healthcare, leisure, education, sports, socializing, ...
+possible areas of inquiry could include (but are not limited to): urban mobility, international mobility, voting, education, healthcare, leisure, sports, socializing, integration, bureaucracy, trade, ...
+
+[link to discourse topic]()
 
 __topics__
 
 As a prelude to next week's project, this session will present ideation and brainstorming techniques for social imagination and worldbuilding. We will investigate how we can come up with new perspectives on over-arching narratives, and practice with short exercises.
 
-- exercise review
+- social imaginations
 - presentation of imagination techniques
   - three horizons for the future
   - what kind of ancestors?
+- diegetic interfaces
 - in-class brainstorm session
 
 __technical__
@@ -161,9 +181,14 @@ __prelude__
 
 read "the imaginary crisis". read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project. come ready to present and discuss them in class.
 
+[link to discourse topic]()
+
 __topics__
 
 This session will allow students to present their ideas for their final project, from the concept to the proposed implementation. Students will be encouraged to provide feedback to each other during and after the presentations.
+
+- project presentations
+- planning and production
 
 __technical__
 
@@ -183,9 +208,15 @@ __prelude__
 
 start laying out the media elements you will need to communicate your virtual worlds, how the organization of the space and how its responsiveness could contribute to the worldbuilding. 
 
+[link to discourse topic]()
+
 __topics__
 
 Beyond strict written and visual media as conveyors of arguments, this session will explore how algorithms can be designed and implemented in order to suggest possibilities, courses of actions, and worldviews upon their audiences.
+
+- procedural rhetoric
+- morals and ethics in videogames
+- seeing in a computer
 
 __technical__
 
@@ -205,9 +236,15 @@ __prelude__
 
 think of a moment that you had online. what made it special? to what extent did you connect with someone? to what extent did you not?
 
+[link to discourse topic]()
+
 __topics__
 
 This session will focus on the inclusion of networked media within spaces (both virtual and physical). From network art to the smart city, we will explore how connections, flows, distance and proximity can influence certain approaches of our world.
+
+- networked art
+- internets of things
+- relational aesthetics
 
 __technical__
 
@@ -224,9 +261,14 @@ __prelude__
 
 find a website and explain how its layout conveys a story (note: provide a list?)
 
+[link to discourse topic]()
+
 __topics__
 
 This session will focus on building, publishing and presenting the students projects. An artwork doesn't exist in a void; we will see how it is possible, and desirable, to display this artwork within a given context to facilitate the audience's engagement with the artwork.
+
+- making an artwork work
+- transmedia storytelling
 
 __technical__
 
