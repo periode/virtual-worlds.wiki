@@ -65,7 +65,7 @@ __technical__
 
 __homework__
 
-the point of the homework should be to focus on gathering images first and foremost (visual literacy), and then on how to put them around in unity, on a flat plane. the conceptual starting point is the hidden narative
+the point of the homework should be to focus on gathering images first and foremost (visual literacy), and then on how to put them around in unity, on a flat plane. the conceptual starting point is the hidden narative discussed as a prelude at the start of the session.
 
 - (normal) add images as sprites, 3d models and sounds
 - (extra) add multiple sounds, pipe them into unity's audio mixer to fine tune a soundscape
@@ -170,7 +170,7 @@ __technical__
 
 __homework__
 
-the point of the __first__ homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it exclusively through UI elements (no other gameobject than a flat plane)
+the point of the homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it exclusively through UI elements (no other gameobject than a flat plane, screen space UI and world space UI)
 
 - (normal) use images and texts and buttons
 - (extra) use additional interaction elements (scrollbars, dropdowns, toggles)
