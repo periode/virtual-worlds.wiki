@@ -2,13 +2,13 @@
 
 ## Description
 
-Your final project will be a virtual exhibition about a possible world. Your virtual world should convey a clear and strong message based on social imagination. Such a message can appear through different media (images, audio, videos, text, models), through scenography (architecture, lighting, perspective), and through procedures (interactions, triggers and animations).
+Your final project will be a virtual exhibition about a possible world, with a clear and strong message based on social imagination. Such a message can appear through different media (images, audio, videos, text, models), through scenography (architecture, lighting, perspective), and through procedures (interactions, triggers and animations).
 
 The evaluation of the quality of the project will concern three phases:
 
-- quality of the world you're presenting (fiction, imagination, plausibility, usefulness)
-- quality of the building process (asset collection, creation, research and backstory)
-- quality of the final result (clear, stable and engaging experience)
+- **worldmaking** — the quality of the world you're presenting (fiction, imagination, plausibility, usefulness)
+- **research** — the quality of the building process (asset collection, creation, research and backstory)
+- **implementation** — the quality of the final result (clear, stable and engaging experience)
 
 ## Grading rubric
 
@@ -18,22 +18,25 @@ Your pass/fail grade for the final project will depend on the following rubrics
 
 | coherence | cogency | comprehensiveness | compactness |
 |---------- | ------- | ----------------- | ----------- |
-| do all the elements presented make sense together? | is it persuasive? | do you cover most of the aspects of your idea? | is every item necessary?
+| do all the elements presented make sense together? | is it persuasive? | do you cover most of the aspects of your idea? | is there one clear main concept/message
 | do all elements refer to the same set of ideas? | is it useful? | do you present both first and second order consequences? | is every item's main reference to the overall idea?
-|  |  | do you think in terms of past, present and future? | |
+|  | does it ask interesting questions? | do you think in terms of past, present and future? | is it clear what each item is referencing? |
 
 ### Research
 
-| original material | background stories and metadata | diversity of assets | clarity of communication |
-|------------------ | ------------------------------- | ------------------- | ------------------------ |
-| did you final original material to support the plausibility of your idea? | did you provide some background information on some objects | did you use images, sounds, models, text? | how good is your UI?
+| selecting material | background stories and metadata |
+|------------------ | ------------------------------- |
+| did you find original material to support the plausibility of your idea? | did you provide some background information on some objects? |
+| did you sift through your collected material to highlight the most important elements? | does your metadata hint at other possible stories? |
+| are your sources diverse? | |
   
-### Technical
+### Implementation
 
-| fluidity | soundness of implementation | relevance of interactions | pushing new boundaries |
-|--------- | --------------------------- |-------------------------- | ---------------------- |
-| is it bug-free? | is it performant? does it load fast? | how relevant and engaging are the interactions? | did you push yourself to learn new things?
-| is the spatial layout appropriate to your idea? | did you user-test it extensively? | how obvious are the interactions? do they detract from the main message? | did you use additional packages?
+| fluidity and soundness | space & interactions | pushing new boundaries | assets & communication
+|--------- |-------------------------- | ---------------------- | ------------- |
+| is it bug-free? is it performant? does it load fast? | how relevant and engaging are the interactions? | did you push yourself to learn new things? | did you use images, sounds, models, text?
+| did you user-test it extensively? | how obvious are the interactions? do they detract from the main message? | did you use additional packages? | did you modify any of them?
+| | is the spatial layout appropriate to your idea? | how good is your UI? Did you push yourself to make it diegetic? |
 
 ## Submission process
 
