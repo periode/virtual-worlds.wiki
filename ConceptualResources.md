@@ -12,33 +12,33 @@ This page includes readings, projects and inspirations. Feel free to add more by
 
 ### 2 - ways of worldmaking
 
-- Nelson Goodman - Ways of Worldmaking
+- [Nelson Goodman - Ways of Worldmaking](https://github.com/periode/virtual-worls/blob/master/resources/readings/goodman_ways_of_worldmaking.pdf), particularly chapters I, VI and VII.
 - [Daniel Miller - Artefacts and the Meaning of Things](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf)
 - [Paul DuGay and Stuart Hall - Doing Cultural Studies: The Story of the Sony Walkman](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf)
 - [Surken & Cartwright - The Practice of Looking: Image, Power and Politics](https://carvajalwamfa18.files.wordpress.com/2018/08/sturken-and-cartwright-practices-of-looking.pdf)
 
 ### 3 - environmental storytelling
 
-- Kevin Lynch - The Image of the City
+- [Kevin Lynch - The Image of the City](https://github.com/periode/virtual-worls/blob/master/resources/readings/lynch_the_image_of_the_city.pdf), particularly chapters I and III.
 - [The Scenography of Kentucky Route Zero](https://www.gamasutra.com/view/news/277019/Video_The_scenography_of_Kentucky_Route_Zero.php)
 - [Michael Nitsche - Architectural Approaches](https://github.com/periode/alternate-realities/blob/master/assets/pdf/nitsche.pdf)
-- Henry Jenkins - Environmental Storytelling
+- [Henry Jenkins - Game Design as Narrative Architecture](https://web.mit.edu/~21fms/People/henry3/games&narrative.html)
 
 ### 4 - responsive spaces
 
-- Myron Krueger, Artifical Reality
-- Janet Murray - Hamlet on the Holodeck
+- [Myron Krueger - Rersponsive Environments](http://www.ctcs505.com/wp-content/uploads/2016/01/Krueger.pdf)
+- [Janet Murray - Hamlet on the Holodeck](https://github.com/periode/virtual-worls/blob/master/resources/readings/murray_hamlet_on_the_holodeck.pdf)
 - [Marie-Laure Ryan - Narrative in Games](www.ctcs505.com/wp-content/uploads/2016/01/Ryan-Narrative-Games.pdf)
 - [Margaret Morse - Poetics of Interactivity](http://www.immersence.com/publications/2003/2003-Mmorse-full.html)
 - [Karen Collins - Sound Interacitivity](https://github.com/periode/alternate-realities/blob/master/assets/pdf/collins.pdf)
 
 ### 5 - design approaches
 
-- Geoff Mulgan - The Imaginary Crisis
+- [Geoff Mulgan - The Imaginary Crisis](https://github.com/periode/virtual-worls/blob/master/resources/readings/mulgan_the_imaginary_crisis_web.pdf)
 
 ### 7 - procedural rhetoric
 
-- Ian Bogost - Procedural Rhetoric
+- [Ian Bogost - Procedural Rhetoric](https://github.com/periode/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf)
 
 ### 8 - network embrace
 
@@ -46,8 +46,8 @@ This page includes readings, projects and inspirations. Feel free to add more by
 
 ## Fiction
 
-- Jose Luis Borges - Fictions
-- Italo Cavlino - Invisble Cities
+- [Jose Luis Borges - Fictions](https://posthegemony.files.wordpress.com/2013/02/borges_collected-fictions.pdf), particularly *The garden of forking paths*, *Tlön, Uqbar, Orbis Tertius* and *The Library of Babel*.
+- [Italo Cavlino - Invisble Cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf))
 - [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror)
 
 # Projects
