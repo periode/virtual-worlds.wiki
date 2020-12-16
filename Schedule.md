@@ -18,7 +18,7 @@
 
 __prelude__
 
-- invisible cities - read a couple, pick one, write down why you liked it, highlighting the *main idea* of the city, and how it's concretely manifested (in its architecture, practices, location, social groups, etc.).
+- read a couple of the sections from italo calvino's [invisible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf). pick one or two and write down why you liked it, highlighting the *main idea* of the city, and how it's concretely manifested (in its architecture, practices, location, social groups, etc.).
 
 [link to discourse topic]()
 
@@ -92,14 +92,14 @@ This session will focus on how spatial design can act as a communicative tools, 
 __technical__
 
 - Prefabs, transforms and instantiation
-- Models and materials
+- Animations
 
 __homework__
 
 the point of the homework should be that you think about expressive spaces (spaces that are based around an idea, around a concept, a symbol), as well as about game objects, movement, manipulations in unity, and moving around, camera, etc.
 
 - (normal) build a 3D environment using only primitive game objects, building at least 3 different "rooms"
-- (extra) add some interactivity by making the primitives move
+- (extra) add some expressivity by animating those primitives
 
 ## 4 - responsive spaces
 
@@ -121,7 +121,6 @@ __technical__
 
 - Working with triggers and colliders
 - Lighting in Unity
-- Animations
 
 __homework__
 

@@ -9,6 +9,14 @@
 - [conceptual resources](ConceptualResources)
 - [class assets](https://drive.google.com/drive/u/1/folders/193r6mn2oLRQKAQEU0hduBzM5Quedqw2t)
 
+## before the course
+
+- look over the [schedule](Schedule), to get yourself acquainted with the topics and flow of the class.
+- notice that the first homework centers around a discussion of [invsible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf).
+- watch some of the [unity videos](https://www.youtube.com/playlist?list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q) recorded for this class.
+- checkout the [resources](ConceptualResources) for additional readings and projects inspiration.
+- start thinking about the kind of world you would like to live in, a hundred years from now, and how it would concretely look like. imagine that, 200 years later, you're tasked to make a museum exhibition about this world.
+
 ## questions, help and office hours
 
 all technical questions should preferably be asked on [discourse](https://discourse.imany.io/) with the tag `virtual-worlds`.

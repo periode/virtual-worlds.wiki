@@ -4,7 +4,12 @@ This page includes videos and articles related to technical matters. Feel free t
 
 ## Class videos
 
-- coming soon
+- [youtube playlist](https://www.youtube.com/playlist?list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q)
+- - [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2)
+- - [2 - importing assets](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
+- - [3 - prefabs, instantiation and animations](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=4)
+- - [4 - physics, triggers and lights](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=5)
+- - [5 - user interfaces and canvas](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
 
 ## Additional tutorials
 

@@ -15,7 +15,7 @@ This page includes readings, projects and inspirations. Feel free to add more by
 - Nelson Goodman - Ways of Worldmaking
 - [Daniel Miller - Artefacts and the Meaning of Things](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf)
 - [Paul DuGay and Stuart Hall - Doing Cultural Studies: The Story of the Sony Walkman](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf)
-- Visual literacy
+- [Surken & Cartwright - The Practice of Looking: Image, Power and Politics](https://carvajalwamfa18.files.wordpress.com/2018/08/sturken-and-cartwright-practices-of-looking.pdf)
 
 ### 3 - environmental storytelling
 
@@ -57,3 +57,4 @@ This page includes readings, projects and inspirations. Feel free to add more by
 - [The Fullbright Company - Gone Home](https://gonehome.game/)
 - [This is Ours](https://www.thisisours.us/)
 - [Hito Steyerl - Actual Reality OS](https://www.serpentinegalleries.org/whats-on/hito-steyerl-actual-reality-os/)
+- [Pippin Barr - It is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/)
