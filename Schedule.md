@@ -20,7 +20,7 @@ __prelude__
 
 - read a couple of the sections from italo calvino's [invisible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf). pick one or two and write down why you liked it, highlighting the *main idea* of the city, and how it's concretely manifested (in its architecture, practices, location, social groups, etc.).
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -37,9 +37,9 @@ __technical__
 
 __homework__
 
-get up and running in unity by having a flat plane and a camera that allows you to move around.
+Get up and running in Unity. Start by having a flat plane and a camera that allows you to move around. You will need to parent the main camera to a GameObject, and then add a script on that GameObject which will make the GameObject move and look around.
 
-- (normal) be able to move up, down, right, left and rotate
+- (normal) be able to move up, down, right, left and rotate around. Use `Transform.Translate()` for movement and `Transform.RotateAround()` for rotation.
 - (extra) add a camera control with the mouse
 
 ## 2 - ways of worldmaking
@@ -48,7 +48,7 @@ __prelude__
 
 Think of a story from your respective communities: which are the dominant narratives? which are the hidden ones? what are some exhibits that one could show in order to support the hidden narratives?
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -65,9 +65,9 @@ __technical__
 
 __homework__
 
-the point of the homework should be to focus on gathering images first and foremost (visual literacy), and then on how to put them around in unity, on a flat plane. the conceptual starting point is the hidden narative discussed as a prelude at the start of the session.
+The point of the homework is to focus on gathering images first and foremost, developping on the concept of visual literacy. As such, you should first gather medial elements (images, sounds, 3d models, videos) related to your hidden narrative discussed in the prelude and in class. Then, lay them out in Unity using Sprites, Objects, VideoPlayer components and AudioSource components such that they can be inspected by walking around with your character controller made in your previous homework.
 
-- (normal) add images as sprites, 3d models and sounds
+- (normal) add images as sprites, 3d models and sounds. include one image that you've modified with Photoshop to create a "fake evidence".
 - (extra) add multiple sounds, pipe them into unity's audio mixer to fine tune a soundscape
 
 ## 3 - environmental storytelling
@@ -78,7 +78,7 @@ find a random place on google maps (e.g. [https://random-ize.com/random-map/](ht
 
 - imagine that something crucial in a group of people's lives happened here, but all traces of it have been cleaned up. describe what happened, what was cleaned up, and describe what new elements could be added/built in order to highlight this past story.
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -96,18 +96,18 @@ __technical__
 
 __homework__
 
-the point of the homework should be that you think about expressive spaces (spaces that are based around an idea, around a concept, a symbol), as well as about game objects, movement, manipulations in unity, and moving around, camera, etc.
+The point of the homework is to think about expressive spaces (spaces that are based around an idea, around a concept, a symbol), as well as about game objects, movement, manipulations in unity, and moving around, camera, etc. Depending on the idea/concept/symbol/emotion you choose, think of how big the rooms should be, how they relate to each other, what colors are the walls, whether you can see outside, whether you can access them easily, etc.
 
 - (normal) build a 3D environment using only primitive game objects, building at least 3 different "rooms"
-- (extra) add some expressivity by animating those primitives
+- (extra) create a prefab from a group of parented GameObjects representing a "pattern" of the chosen idea/concept, and instantiate them across the space.
 
 ## 4 - responsive spaces
 
 __prelude__
 
-think of a time you've interacted in a museum. What kind of interaction was it? With what? How did it contribute to your visit and experience? If the interaction was limited, can you think of an interaction which would have improved the visit?
+Think of a time you've interacted in a museum. What kind of interaction was it? With what? How did it contribute to your visit and experience? If the interaction was limited, can you think of an interaction which would have improved the visit?
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -124,10 +124,10 @@ __technical__
 
 __homework__
 
-the point of the homework is to focus on spatial interactivity: movement as a trigger and light/animation as a means of attention/persuasion.
+The point of the homework is to focus on spatial interactivity and scenography: movement as a trigger and light/animation as a means of attention/persuasion.
 
-- (normal) add one trigger to change the lighting of the scene/of an element of the scene. try to be as dramatic as possible.
-- (extra) ??? fade the skybox? have slow and subtle changes?
+- (normal) add one trigger to change the lighting of the scene/of an element of the scene. try to trigger emotions with light: is it dramatic? cozy? industrial?
+- (extra) use additional Unity lighting elements (skybox, global illumination, environmental probes, camera post-processing) to further support your desired atmosphere.
 
 ## 5 - design approaches
 
@@ -149,7 +149,7 @@ tools:
 
 possible areas of inquiry could include (but are not limited to): urban mobility, international mobility, voting, education, healthcare, leisure, sports, socializing, integration, bureaucracy, trade, ...
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -169,18 +169,18 @@ __technical__
 
 __homework__
 
-the point of the homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it exclusively through UI elements (no other gameobject than a flat plane, screen space UI and world space UI)
+The point of the homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it exclusively through UI elements (no other gameobject than a flat plane, screen space UI and world space UI), in a roughly interactive digital collage. Some examples of worldviews-as-interface include [it is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/), [windows 93](https://www.windows93.net), or [papers, please](https://www.youtube.com/watch?v=TDD5OOAcTUg).
 
-- (normal) use images and texts and buttons
+- (normal) use images and texts and buttons. you are expected to change the default fonts, colors and background-images that Unity provides.
 - (extra) use additional interaction elements (scrollbars, dropdowns, toggles)
 
 ## 6 - idea presentation
 
 __prelude__
 
-read "the imaginary crisis". read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project. come ready to present and discuss them in class.
+read Geoff Mulgan's [The Imaginary Crisis](https://github.com/periode/virtual-worls/blob/master/resources/readings/mulgan_the_imaginary_crisis_web.pdf). Then read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project, possibly including inspirations and moodboards. Come ready to present and discuss them in class.
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -196,10 +196,10 @@ __technical__
 
 __homework__
 
-the point of the homework is to think of _subtle_ interactions, interactions of the gaze. implement some raycasting to change the scene layout or elements based on where the player is looking.
+The point of the homework is to think of _subtle_ interactions, interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project.
 
-- (normal) one raycasting
-- (extra) ??
+- (normal) one raycasting which allows you to change the state/behaviour/appearance of a game object at a distance.
+- (extra) one raycasting which allows you to create a mark on another game object (graffiti, signature, sticker, etc.).
 
 ## 7 - procedural rhetoric
 
@@ -207,7 +207,7 @@ __prelude__
 
 start laying out the media elements you will need to communicate your virtual worlds, how the organization of the space and how its responsiveness could contribute to the worldbuilding. 
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -224,10 +224,10 @@ __technical__
 
 __homework__
 
-the point of the homework is to highlight _distributed agency_, how some items might connect to others. we might also want to explore the concept and possibilities of _emergence_.
+The point of the homework is to highlight _distributed agency_, how some items might connect to others, using Unity's `Event` system. Additionally, the homeworks could be touching on the concept and possibilities of _emergence_.
 
-- (normal) have objects communicate to one another
-- (extra) ??? something like the boids in nature of code?
+- (normal) Create 30+ instances of one (or more) prefabs. Include an event listener script to listen for any interactions from the player and trigger a behaviour at that moment. Think of what are some common (and less common) collections of object we have around us (light bulbs in a warehouse, stars in the sky, several phones ringing, etc.)
+- (extra) Explore emergence by adding *simple* inhabitants to the world, using either [ML Agents](https://unity.com/products/machine-learning-agents) or by [Flocking](http://wiki.unity3d.com/index.php/Flocking). Think of why these inhabitants would be attracted to/repulsed by something in your world.
 
 ## 8 - network embrace
 
@@ -235,7 +235,7 @@ __prelude__
 
 think of a moment that you had online. what made it special? to what extent did you connect with someone? to what extent did you not?
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -252,7 +252,7 @@ __technical__
 
 __homework__
 
-do at least two rounds of user testing, with someone from the other section. you can either arrange a zoom or talk about it over google docs.
+Do at least two rounds of user testing, with someone from the other section. you can either arrange a zoom or talk about it over google docs.
 
 ## 9 - framing and presenting
 
@@ -260,7 +260,7 @@ __prelude__
 
 find a website and explain how its layout conveys a story (note: provide a list?)
 
-[link to discourse topic]()
+post your responses on the discourse topic - (upcoming)
 
 __topics__
 
@@ -276,7 +276,7 @@ __technical__
 
 __homework__
 
-layout a simple `itch.io` page for your build. think of which elements you can re-use from your 3D world to put them on the 2D space of a webpage, in order to keep it all as coherent as possible.
+Layout a simple `itch.io` page for your build. Think of which elements you can re-use from your 3D world to put them on the 2D space of a webpage, in order to keep it all as coherent as possible.
 
 ## 10 - testing and feedback
 
