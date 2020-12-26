@@ -17,6 +17,9 @@ This page includes videos and articles related to technical matters. Feel free t
 - [Unity Learn - Lights](https://learn.unity.com/tutorial/introduction-to-lighting-and-rendering#5c7f8528edbc2a002053b532)
 - [Unity Learn - UI](https://learn.unity.com/tutorial/ui-components)
 - [Unity Manual - Importing Models](https://docs.unity3d.com/Manual/ImportingModelFiles.html)
+- [Unity Manual - Building for WebGL](https://docs.unity3d.com/Manual/webgl-gettingstarted.html)
+  - [Using Graphics](https://docs.unity3d.com/Manual/webgl-graphics.html)
+  - [Using Audio](https://docs.unity3d.com/Manual/webgl-audio.html)
 
 # Additional Software
 

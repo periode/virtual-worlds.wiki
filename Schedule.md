@@ -40,7 +40,7 @@ __homework__
 Get up and running in Unity. Start by having a flat plane and a camera that allows you to move around. You will need to parent the main camera to a GameObject, and then add a script on that GameObject which will make the GameObject move and look around.
 
 - (normal) be able to move up, down, right, left and rotate around. Use `Transform.Translate()` for movement and `Transform.RotateAround()` for rotation.
-- (extra) add a camera control with the mouse
+- (extra) add a camera control with the mouse, and use a `CharacterController` component for more realistic movement.
 
 ## 2 - ways of worldmaking
 
@@ -178,7 +178,7 @@ The point of the homework is to come up with an alternative worldview (based on 
 
 __prelude__
 
-read Geoff Mulgan's [The Imaginary Crisis](https://github.com/periode/virtual-worls/blob/master/resources/readings/mulgan_the_imaginary_crisis_web.pdf). Then read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project, possibly including inspirations and moodboards. Come ready to present and discuss them in class.
+Read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project, possibly including inspirations and moodboards. Come ready to present and discuss them in class.
 
 post your responses on the discourse topic - (upcoming)
 
@@ -188,15 +188,17 @@ This session will allow students to present their ideas for their final project,
 
 - project presentations
 - planning and production
+- build systems
 
 __technical__
 
 - EventSystem
 - Raycasting
+- SceneManagement and Building
 
 __homework__
 
-The point of the homework is to think of _subtle_ interactions, interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project.
+The point of the homework is to think of _subtle_ interactions, interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project. Additionally, think of what it means to *look at* something, whether it's inspecting, inquiring, staring, reacting, etc. Finally, *build your project to WebGL* and upload it to [itch.io](https://itch.io) to get familiar with the build process.
 
 - (normal) one raycasting which allows you to change the state/behaviour/appearance of a game object at a distance.
 - (extra) one raycasting which allows you to create a mark on another game object (graffiti, signature, sticker, etc.).
@@ -227,7 +229,8 @@ __homework__
 The point of the homework is to highlight _distributed agency_, how some items might connect to others, using Unity's `Event` system. Additionally, the homeworks could be touching on the concept and possibilities of _emergence_.
 
 - (normal) Create 30+ instances of one (or more) prefabs. Include an event listener script to listen for any interactions from the player and trigger a behaviour at that moment. Think of what are some common (and less common) collections of object we have around us (light bulbs in a warehouse, stars in the sky, several phones ringing, etc.)
-- (extra) Explore emergence by adding *simple* inhabitants to the world, using either [ML Agents](https://unity.com/products/machine-learning-agents) or by [Flocking](http://wiki.unity3d.com/index.php/Flocking). Think of why these inhabitants would be attracted to/repulsed by something in your world.
+- (extra) Explore emergence by adding *simple* inhabitants to the world, using [Flocking](http://wiki.unity3d.com/index.php/Flocking), as also mentioned in the [Nature Of Code](https://natureofcode.com/book/chapter-6-autonomous-agents/) tutorials. Think of why these inhabitants would be attracted to/repulsed by something in your world.
+- (extra)(extra) dig into [ML Agents](https://unity.com/products/machine-learning-agents) for machine learning-powered inhabitants.
 
 ## 8 - network embrace
 
