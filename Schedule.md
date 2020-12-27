@@ -261,13 +261,11 @@ Do at least two rounds of user testing, with someone from the other section. you
 
 __prelude__
 
-find a website and explain how its layout conveys a story (note: provide a list?)
-
-post your responses on the discourse topic - (upcoming)
+make progress on your final project.
 
 __topics__
 
-This session will focus on building, publishing and presenting the students projects. An artwork doesn't exist in a void; we will see how it is possible, and desirable, to display this artwork within a given context to facilitate the audience's engagement with the artwork.
+This session will focus on building, publishing and presenting your projects. An artwork doesn't exist in a void; we will see how it is possible, and desirable, to display this artwork within a given context to facilitate the audience's engagement with the artwork.
 
 - making an artwork work
 - transmedia storytelling
@@ -285,9 +283,11 @@ Layout a simple `itch.io` page for your build. Think of which elements you can r
 
 __prelude__
 
-none
+finish your final project. upload it to `itch.io`, share the link with pierre and record a video of a walkthrough.
 
-This session will be dedicated to presenting and testing your projects to your classmates, incorporating feedback and perspectives into your virtual space, including open office hours.
+__topics__
+
+This session will be dedicated to presenting your projects to your classmates, incorporating feedback and perspectives into your virtual space for the program-wide presentations on saturday. We'll also recap the class and discuss potential next steps.
 
 __homework__
 
