@@ -25,9 +25,9 @@ all other questions (practical, conceptual, assignments, etc.) should preferably
 
 as for office hours, Pierre holds them everyday from 2:00pm to 3:30pm, and you can book them on the [appointment page](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg).
 
-james will hold bookable office hours every day from 5:00pm to 6:00pm & 10:00pm - 11:00pm, as well as open drop in hours from 9:00pm - 10:00pm. 
- - To book an individual slot visit the [appointment page](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtVR2MwVUVCSTk4fGRlZmF1bHR8ZmIxOTNhZjYxMGM4ZTFiNjY4MTIzMDc5ZGY0OTRlM2M)
- - For drop in hours, simply join the zoom at the [appointed time](https://calendar.google.com/event?action=TEMPLATE&tmeid=NzZoa3FzbDhrdDhiMG05aGIwN2RudmZwMXNfMjAyMTAxMDRUMjAwMDAwWiBqaDMyODRAbnl1LmVkdQ&tmsrc=jh3284%40nyu.edu&scp=ALL)
+James will hold bookable office hours every day from 5:00pm to 6:00pm & 10:00pm - 11:00pm, as well as open drop in hours from 9:00pm - 10:00pm. 
+ - To book an individual office hour visit [James' appointment page](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UUtVR2MwVUVCSTk4fGRlZmF1bHR8ZmIxOTNhZjYxMGM4ZTFiNjY4MTIzMDc5ZGY0OTRlM2M)
+ - For drop in hours, simply join the zoom at the appointed time. [Click here to save a calendar event for these sessions](https://calendar.google.com/event?action=TEMPLATE&tmeid=NzZoa3FzbDhrdDhiMG05aGIwN2RudmZwMXNfMjAyMTAxMDRUMjAwMDAwWiBqaDMyODRAbnl1LmVkdQ&tmsrc=jh3284%40nyu.edu&scp=ALL)
 
 
 if all else fails, email is always there:
