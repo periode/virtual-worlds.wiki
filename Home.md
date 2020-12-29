@@ -12,7 +12,7 @@
 ## before the course
 
 - look over the [schedule](Schedule), to get yourself acquainted with the topics and flow of the class.
-- notice that the first homework centers around a discussion of [invsible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf).
+- notice that the first day centers around a discussion of [invsible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf). please read it and post your thoughts on the discourse.
 - watch some of the [unity videos](https://www.youtube.com/playlist?list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q) recorded for this class.
 - checkout the [resources](ConceptualResources) for additional readings and projects inspiration.
 - start thinking about the kind of world you would like to live in, a hundred years from now, and how it would concretely look like. imagine that, 200 years later, you're tasked to make a museum exhibition about this world.

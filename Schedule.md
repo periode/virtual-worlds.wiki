@@ -65,7 +65,7 @@ __technical__
 
 __homework__
 
-The point of the homework is to focus on gathering images first and foremost, developping on the concept of visual literacy. As such, you should first gather medial elements (images, sounds, 3d models, videos) related to your hidden narrative discussed in the prelude and in class. Then, lay them out in Unity using Sprites, Objects, VideoPlayer components and AudioSource components such that they can be inspected by walking around with your character controller made in your previous homework.
+The point of the homework is to focus on gathering media elements, building on the concept of visual literacy. Start by gathering media elements (images, sounds, 3d models, videos) related to your hidden narrative discussed in class. Then, lay them out in Unity using Sprites, Objects, VideoPlayer components and AudioSource components such that they can be inspected by walking around with your character controller made in your previous homework.
 
 - (normal) add images as sprites, 3d models and sounds. include one image that you've modified with Photoshop to create a "fake evidence".
 - (extra) add multiple sounds, pipe them into unity's audio mixer to fine tune a soundscape
@@ -111,7 +111,7 @@ post your responses on the discourse topic - (upcoming)
 
 __topics__
 
-Building on the previous day, this session will survey how spaces communicate concepts in the traditions of installation art, exhibition design and architecture. This will provide us with a more theoretical and historical overview of attempts at manifesting ideas through constructions. A special emphasis will be on the interactive components of these works.
+This session will focus on interaction as a means of storytelling. Whether by explicitly communicating concepts, by evoking emotions or by encouraging certain behaviors, interactions are an integral part to how one *exists* in the world. After looking at how interactions can be broadly categorized, we'll discuss how they augment existing spaces and objects, and how they reinforce our fictions.
 
 - augmented reality
 - implicit and explicit interactions
@@ -140,7 +140,7 @@ tools:
 - *inversion* (invert a relationship between actors)
 - *integration* (integrate other areas into your area)
 - *extension* (extend the domain of your area to other actors, other areas, other times, etc.)
-- *differentiation* (separate your are into sub-areas, for different moments, different groups, different places, etc.)
+- *differentiation* (separate your area into sub-areas, for different moments, different groups, different places, etc.)
 - *addition* (add one aspect, such as a technology, a belief, a group, which would change the dynamic of your area)
 - *substraction* (add one aspect, such as a technology, a belief, a group, which would change the dynamic of your area)
 - *translation* (apply the characteristics of your area to another area, and think of how both of these areas could change as a result)
@@ -153,7 +153,7 @@ post your responses on the discourse topic - (upcoming)
 
 __topics__
 
-As a prelude to next week's project, this session will present ideation and brainstorming techniques for social imagination and worldbuilding. We will investigate how we can come up with new perspectives on over-arching narratives, and practice with short exercises.
+Since next week will be dedicated to developing your final project, this session will present ideation and brainstorming techniques for social imagination and worldbuilding. We will investigate how we can come up with new perspectives on over-arching narratives, and practice with short exercises.
 
 - social imaginations
 - presentation of imagination techniques
@@ -178,7 +178,7 @@ The point of the homework is to come up with an alternative worldview (based on 
 
 __prelude__
 
-Read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project, possibly including inspirations and moodboards. Come ready to present and discuss them in class.
+Read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project, including inspirations and moodboards. Come ready to present and discuss them in class.
 
 post your responses on the discourse topic - (upcoming)
 
