@@ -20,7 +20,7 @@ __prelude__
 
 - read a couple of the sections from italo calvino's [invisible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf). pick one or two and write down why you liked it, highlighting the *main idea* of the city, and how it's concretely manifested (in its architecture, practices, location, social groups, etc.).
 
-post your responses on the discourse topic - (upcoming)
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-prelude-1-invisible-cities/285)
 
 __topics__
 
