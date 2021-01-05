@@ -20,6 +20,11 @@ This page includes videos and articles related to technical matters. Feel free t
 - [Unity Manual - Building for WebGL](https://docs.unity3d.com/Manual/webgl-gettingstarted.html)
   - [Using Graphics](https://docs.unity3d.com/Manual/webgl-graphics.html)
   - [Using Audio](https://docs.unity3d.com/Manual/webgl-audio.html)
+
+## Moving and looking around
+
+- [Brackey's tutorial](https://www.youtube.com/watch?v=_QajrabyTJc)
+- [Prototype pack](https://assetstore.unity.com/packages/essentials/tutorial-projects/asset-unlock-3d-prototyping-pack-183069)
 - [Unity Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) - elaborate camera rig
   - [Video Tutorial](https://www.youtube.com/watch?v=_QajrabyTJc)
 
