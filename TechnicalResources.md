@@ -20,6 +20,7 @@ This page includes videos and articles related to technical matters. Feel free t
 - [Unity Manual - Building for WebGL](https://docs.unity3d.com/Manual/webgl-gettingstarted.html)
   - [Using Graphics](https://docs.unity3d.com/Manual/webgl-graphics.html)
   - [Using Audio](https://docs.unity3d.com/Manual/webgl-audio.html)
+- [Unity Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) - elaborate
 
 # Additional Software
 
