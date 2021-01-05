@@ -26,3 +26,11 @@ This page includes videos and articles related to technical matters. Feel free t
 - [Basic Sound Editing in Audacity](https://www.youtube.com/watch?v=7LQO9EsCV-U)
 - [Image composition in Photoshop](https://www.youtube.com/watch?v=vWGcKU8WpaU)
 - [3D modeling in Blender](https://www.blender.org/support/tutorials/)
+
+# 3D Models
+
+- [SketchFab](https://sketchfab.com/features/download)
+- [Clara.io](https://clara.io/library)
+- [TurboSquid](https://www.turbosquid.com)
+- [Thingiverse](https://www.thingiverse.com/)
+- [CGTrader](https://www.cgtrader.com/)
