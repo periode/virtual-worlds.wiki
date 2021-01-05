@@ -78,7 +78,7 @@ find a random place on google maps (e.g. [https://random-ize.com/random-map/](ht
 
 - imagine that something crucial in a group of people's lives happened here, but all traces of it have been cleaned up. describe what happened, what was cleaned up, and describe what new elements could be added/built in order to highlight this past story.
 
-post your responses on the discourse topic - (upcoming)
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-prelude-3-environmental-storytelling/294)
 
 __topics__
 
