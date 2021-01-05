@@ -4,6 +4,7 @@
 
 - [syllabus](https://github.com/periode/virtual-worlds/blob/main/resources/syllabus.md)
 - [schedule](Schedule)
+- [course notes](https://periode.github.io/virtual-worlds/)
 - [final project](FinalProject)
 - [technical resources](TechnicalResources)
 - [conceptual resources](ConceptualResources)
