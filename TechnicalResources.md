@@ -21,6 +21,7 @@ This page includes videos and articles related to technical matters. Feel free t
   - [Using Graphics](https://docs.unity3d.com/Manual/webgl-graphics.html)
   - [Using Audio](https://docs.unity3d.com/Manual/webgl-audio.html)
 - [Unity Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) - elaborate camera rig
+  - [Video Tutorial](https://www.youtube.com/watch?v=_QajrabyTJc)
 
 # Additional Software
 
