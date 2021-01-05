@@ -76,3 +76,4 @@ This page includes readings, projects and inspirations. Feel free to add more by
 - [This is Ours](https://www.thisisours.us/)
 - [Hito Steyerl - Actual Reality OS](https://www.serpentinegalleries.org/whats-on/hito-steyerl-actual-reality-os/)
 - [Pippin Barr - It is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/)
+- [Pedro Sanches - Virtual Space Thesis](http://avirtualspace.xyz/)

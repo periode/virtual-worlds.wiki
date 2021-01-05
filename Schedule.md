@@ -48,7 +48,7 @@ __prelude__
 
 Think of a story from your respective communities: which are the dominant narratives? which are the hidden ones? what are some exhibits that one could show in order to support the hidden narratives?
 
-post your responses on the discourse topic - (upcoming)
+[post your responses on the discourse topic](https://discourse.imany.io/t/vw-prelude-2-hidden-narratives/293)
 
 __topics__
 
