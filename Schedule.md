@@ -236,7 +236,7 @@ The point of the homework is to highlight _distributed agency_, how some items m
 
 __prelude__
 
-think of a moment that you had online. what made it special? to what extent did you connect with someone? to what extent did you not?
+think of a moment that you had online, in which you had an unexpected encounter online. what made it special? to what extent did you connect with someone? to what extent did you not?
 
 post your responses on the discourse topic - (upcoming)
 
