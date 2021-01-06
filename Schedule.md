@@ -107,7 +107,7 @@ __prelude__
 
 Think of a time you've interacted in a museum. What kind of interaction was it? With what? How did it contribute to your visit and experience? If the interaction was limited, can you think of an interaction which would have improved the visit?
 
-post your responses on the discourse topic - (upcoming)
+post your responses on the [discourse topic](https://discourse.imany.io/t/vw-prelude-3-museum-actions/298)
 
 __topics__
 
