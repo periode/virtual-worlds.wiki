@@ -51,7 +51,7 @@ This page includes readings, projects and inspirations. Feel free to add more by
 
 ### 5 - design approaches
 
-- [Geoff Mulgan - The Imaginary Crisis](https://github.com/periode/virtual-worls/blob/master/resources/readings/mulgan_the_imaginary_crisis_web.pdf)
+- [Geoff Mulgan - The Imaginary Crisis](https://github.com/periode/virtual-worlds/blob/master/resources/readings/mulgan_the_imaginary_crisis_web.pdf)
 - - A primer on how to stimulate social imagination, and on why we need it.
 
 ### 7 - procedural rhetoric
