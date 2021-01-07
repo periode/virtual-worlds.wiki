@@ -133,7 +133,7 @@ The point of the homework is to focus on spatial interactivity and scenography: 
 
 __prelude__
 
-pick one area of life and imagine alternatives to and developments from it by using geoff mulgan's tools for creativity. pick at least three tools and write a couple of sentence about the situation that these tools would generate.
+pick one area of life and imagine alternatives to and developments from it by using [geoff mulgan's tools for creativity](https://github.com/periode/virtual-worlds/blob/master/resources/readings/mulgan_the_imaginary_crisis_web.pdf). pick at least three tools and write a couple of sentence about the situation that these tools would generate.
 
 tools:
 
