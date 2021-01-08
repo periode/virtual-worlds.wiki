@@ -180,7 +180,13 @@ __prelude__
 
 Read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project, including inspirations and moodboards. Come ready to present and discuss them in class.
 
-post your responses on the discourse topic - (upcoming)
+Think about how the future world differs from the current state of things: how is it differently weighed? is anything added or removed from it? are some things combined or split apart?
+
+Think about how you explain the evolution of the situation between now and 500 years later? What are some of the landmarks? Some of the dramatic changes? What are some of the slower developments?
+
+Think about some of the second and third order consequences of your proposed world? How would people, organizations and environments react and adapt to it? How would they react and adapt to those adaptations and reactions?
+
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-6-ideas-presentation/302)
 
 __topics__
 
