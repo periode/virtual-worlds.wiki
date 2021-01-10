@@ -5,11 +5,14 @@ This page includes videos and articles related to technical matters. Feel free t
 ## Class videos
 
 - [youtube playlist](https://www.youtube.com/playlist?list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q)
-- - [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2)
-- - [2 - importing assets](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
-- - [3 - prefabs, instantiation and animations](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=4)
-- - [4 - physics, triggers and lights](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=5)
-- - [5 - user interfaces and canvas](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
+- - [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=1)
+- - [2 - importing assets](https://www.youtube.com/watch?v=cU90JW3Naqs&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2)
+- - [3 - prefabs, instantiation and animations](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
+- - [4 - physics, triggers and lights](https://www.youtube.com/watch?v=4exRpwmfiJM&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=4)
+- - [5 - user interfaces and canvas](https://www.youtube.com/watch?v=uloEkWFSaqc&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=5)
+- - [6 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
+- - [7 - events and coroutines](https://www.youtube.com/watch?v=I8aweZgpbJ8&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=7)
+- - [8 - building and scene management](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8)
 
 ## Additional tutorials
 
