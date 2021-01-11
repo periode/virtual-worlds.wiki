@@ -223,7 +223,9 @@ __prelude__
 
 Layout the spatial environment of your world. Think of the narrative development: where does the visitor start, where do they go? Think of the overall mood of the space: what is the scale of the world, the color of the light, the skybox?
 
-post screenshots on the discourse topic - (upcoming)
+Build the result to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8) and upload it to itch.io.
+
+Post screenshots and the links to the build on [the discourse topic](https://discourse.imany.io/t/vw-7-spatial-layout-and-itch-io-links/303)
 
 __topics__
 
@@ -277,7 +279,7 @@ __technical__
 
 __homework__
 
-Now that you can walk around a space and look at/experience different media objects representing your world, build your project for WebGL and upload it to [itch.io](https://itch.io), even if you still consider it a "work-in-progress" version.
+Now that you can walk around a space and look at/experience different media objects representing your world, build your project for WebGL and update it to [itch.io](https://itch.io), even if you still consider it a "work-in-progress" version.
 
 Do at least one round of user testing, with someone from the other section. (details upcoming)
 
@@ -309,16 +311,16 @@ Layout a simple `itch.io` page for your build. Think of which elements you can r
 
 __prelude__
 
-Finish your final project. Upload it to `itch.io`, share the link with pierre and record a video of a walkthrough.
+Put on the finishing touches on your project. Prioritize the remaining elements of your project, and get in touch with James or Pierre in order to address some last issues you might have. Upload the latest version of your project on itch.io.
 
 __topics__
 
-This session will be dedicated to presenting your projects to your classmates, incorporating feedback and perspectives into your virtual space for the program-wide presentations on saturday. We'll also recap the class and discuss potential next steps.
+This session will be dedicated to presenting your projects to your classmates, incorporating feedback and perspectives into your virtual space for the program-wide presentations on Saturday. We'll also recap the class and discuss potential next steps.
 
 __homework__
 
-none
+Finish your final project. Update it on `itch.io`, share the link, video and documentation on the Discussions page (link upcoming) and record a video of a walkthrough.
 
-## final - presentations
+## final - show and tell
 
 Project presentation to the whole program.
