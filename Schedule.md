@@ -202,7 +202,15 @@ __technical__
 - Raycasting
 - SceneManagement and Building
 
-__homework__
+__homework - final project__
+
+- Write down a list of all the assets you would need to communicate the story of your world (images, sounds, 3d models). Note which ones you probably expect to find after some research, and which ones you will probably have to create.
+- Start planning out what you would need to do each day in order to conclude your project on Friday, including things such as:
+- - laying out the environment (how many rooms or space, what kind of walls, lights, textures, decorations, etc.)
+- - organizing the objects and exhibits (images, videos, texts to be written, audio to be played)
+- - writing and describing what kind of interactions could happen
+
+__homework - technical__
 
 The point of the homework is to think of _subtle_ interactions, interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project. Additionally, think of what it means to *look at* something, whether it's inspecting, inquiring, staring, reacting, etc. Finally, *build your project to WebGL* and upload it to [itch.io](https://itch.io) to get familiar with the build process.
 
@@ -213,9 +221,9 @@ The point of the homework is to think of _subtle_ interactions, interactions of 
 
 __prelude__
 
-start laying out the media elements you will need to communicate your virtual worlds, how the organization of the space and how its responsiveness could contribute to the worldbuilding. 
+Layout the spatial environment of your world. Think of the narrative development: where does the visitor start, where do they go? Think of the overall mood of the space: what is the scale of the world, the color of the light, the skybox?
 
-post your responses on the discourse topic - (upcoming)
+post screenshots on the discourse topic - (upcoming)
 
 __topics__
 
@@ -230,7 +238,15 @@ __technical__
 - Coroutines
 - Messages and Events
 
-__homework__
+__homework - final project__
+
+Start laying out the media elements you will need to communicate your virtual worlds.
+
+Where do you put images, text, [videos](https://docs.unity3d.com/Manual/class-VideoPlayer.html) and 3D objects? How are they grouped together to make sense? How are these groups representing some key aspects of the world the visitor is in?
+
+During this process, which assets do you realize are missing? Will you create them yourself, or find them online?
+
+__homework - technology__
 
 The point of the homework is to highlight _distributed agency_, how some items might connect to others, using Unity's `Event` system. Additionally, the homeworks could be touching on the concept and possibilities of _emergence_.
 
@@ -242,7 +258,7 @@ The point of the homework is to highlight _distributed agency_, how some items m
 
 __prelude__
 
-think of a moment that you had online, in which you had an unexpected encounter online. what made it special? to what extent did you connect with someone? to what extent did you not?
+Think of a moment that you had online, in which you had an unexpected encounter online. What made it special? to what extent did you connect with someone? to what extent did you not?
 
 post your responses on the discourse topic - (upcoming)
 
@@ -261,13 +277,17 @@ __technical__
 
 __homework__
 
-Do at least two rounds of user testing, with someone from the other section. you can either arrange a zoom or talk about it over google docs.
+Now that you can walk around a space and look at/experience different media objects representing your world, build your project for WebGL and upload it to [itch.io](https://itch.io), even if you still consider it a "work-in-progress" version.
+
+Do at least one round of user testing, with someone from the other section. (details upcoming)
 
 ## 9 - framing and presenting
 
 __prelude__
 
-make progress on your final project.
+Make progress on your final project and report on the results of the user-testing. What aspects of your world transpired? Which aspects went unnoticed? What fixes or changes do you plan on making in response to those findings?
+
+Post the responses on the discourse topic - (link upcoming)
 
 __topics__
 
@@ -289,7 +309,7 @@ Layout a simple `itch.io` page for your build. Think of which elements you can r
 
 __prelude__
 
-finish your final project. upload it to `itch.io`, share the link with pierre and record a video of a walkthrough.
+Finish your final project. Upload it to `itch.io`, share the link with pierre and record a video of a walkthrough.
 
 __topics__
 
