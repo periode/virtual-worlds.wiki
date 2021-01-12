@@ -262,7 +262,7 @@ __prelude__
 
 Think of a moment that you had online, in which you had an unexpected encounter online. What made it special? to what extent did you connect with someone? to what extent did you not?
 
-post your responses on the discourse topic - (upcoming)
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-8-remote-interaction/304)
 
 __topics__
 
