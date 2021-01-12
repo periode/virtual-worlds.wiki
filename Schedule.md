@@ -279,9 +279,7 @@ __technical__
 
 __homework__
 
-Now that you can walk around a space and look at/experience different media objects representing your world, build your project for WebGL and update it to [itch.io](https://itch.io), even if you still consider it a "work-in-progress" version.
-
-Do at least one round of user testing, with someone from the other section. (details upcoming)
+Continue making progress on your final project. Make sure that you include at least 10 different objects in total. Include some text UI, set in world space, and think of how you can make it diegetic.
 
 ## 9 - framing and presenting
 
