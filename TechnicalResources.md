@@ -39,6 +39,8 @@ This page includes videos and articles related to technical matters. Feel free t
 
 # 3D Models
 
+(Unity can read `.fbx`, `.dae (Collada)`, `.3ds`, `.dxf`, and `.obj` files)
+
 - [SketchFab](https://sketchfab.com/features/download)
 - [Clara.io](https://clara.io/library)
 - [TurboSquid](https://www.turbosquid.com)
