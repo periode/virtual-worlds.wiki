@@ -78,7 +78,7 @@ find a random place on google maps (e.g. [https://random-ize.com/random-map/](ht
 
 - imagine that something crucial in a group of people's lives happened here, but all traces of it have been cleaned up. describe what happened, what was cleaned up, and describe what new elements could be added/built in order to highlight this past story.
 
-post your responses on the discourse topic - (upcoming)
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-prelude-3-environmental-storytelling/294)
 
 __topics__
 
@@ -107,7 +107,7 @@ __prelude__
 
 Think of a time you've interacted in a museum. What kind of interaction was it? With what? How did it contribute to your visit and experience? If the interaction was limited, can you think of an interaction which would have improved the visit?
 
-post your responses on the discourse topic - (upcoming)
+post your responses on the [discourse topic](https://discourse.imany.io/t/vw-prelude-3-museum-actions/298)
 
 __topics__
 
@@ -133,7 +133,7 @@ The point of the homework is to focus on spatial interactivity and scenography: 
 
 __prelude__
 
-pick one area of life and imagine alternatives to and developments from it by using geoff mulgan's tools for creativity. pick at least three tools and write a couple of sentence about the situation that these tools would generate.
+pick one area of life and imagine alternatives to and developments from it by using [geoff mulgan's tools for creativity](https://github.com/periode/virtual-worlds/blob/master/resources/readings/mulgan_the_imaginary_crisis_web.pdf). pick at least three tools and write a couple of sentence about the situation that these tools would generate.
 
 tools:
 
@@ -180,7 +180,13 @@ __prelude__
 
 Read the [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment) page and prepare __two__ ideas for your final project, including inspirations and moodboards. Come ready to present and discuss them in class.
 
-post your responses on the discourse topic - (upcoming)
+Think about how the future world differs from the current state of things: how is it differently weighed? is anything added or removed from it? are some things combined or split apart?
+
+Think about how you explain the evolution of the situation between now and 500 years later? What are some of the landmarks? Some of the dramatic changes? What are some of the slower developments?
+
+Think about some of the second and third order consequences of your proposed world? How would people, organizations and environments react and adapt to it? How would they react and adapt to those adaptations and reactions?
+
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-6-ideas-presentation/302)
 
 __topics__
 
@@ -196,7 +202,15 @@ __technical__
 - Raycasting
 - SceneManagement and Building
 
-__homework__
+__homework - final project__
+
+- Write down a list of all the assets you would need to communicate the story of your world (images, sounds, 3d models). Note which ones you probably expect to find after some research, and which ones you will probably have to create.
+- Start planning out what you would need to do each day in order to conclude your project on Friday, including things such as:
+- - laying out the environment (how many rooms or space, what kind of walls, lights, textures, decorations, etc.)
+- - organizing the objects and exhibits (images, videos, texts to be written, audio to be played)
+- - writing and describing what kind of interactions could happen
+
+__homework - technical__
 
 The point of the homework is to think of _subtle_ interactions, interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project. Additionally, think of what it means to *look at* something, whether it's inspecting, inquiring, staring, reacting, etc. Finally, *build your project to WebGL* and upload it to [itch.io](https://itch.io) to get familiar with the build process.
 
@@ -207,9 +221,11 @@ The point of the homework is to think of _subtle_ interactions, interactions of 
 
 __prelude__
 
-start laying out the media elements you will need to communicate your virtual worlds, how the organization of the space and how its responsiveness could contribute to the worldbuilding. 
+Layout the spatial environment of your world. Think of the narrative development: where does the visitor start, where do they go? Think of the overall mood of the space: what is the scale of the world, the color of the light, the skybox?
 
-post your responses on the discourse topic - (upcoming)
+Build the result to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8) and upload it to itch.io.
+
+Post screenshots and the links to the build on [the discourse topic](https://discourse.imany.io/t/vw-7-spatial-layout-and-itch-io-links/303)
 
 __topics__
 
@@ -224,7 +240,15 @@ __technical__
 - Coroutines
 - Messages and Events
 
-__homework__
+__homework - final project__
+
+Start laying out the media elements you will need to communicate your virtual worlds.
+
+Where do you put images, text, [videos](https://docs.unity3d.com/Manual/class-VideoPlayer.html) and 3D objects? How are they grouped together to make sense? How are these groups representing some key aspects of the world the visitor is in?
+
+During this process, which assets do you realize are missing? Will you create them yourself, or find them online?
+
+__homework - technology__
 
 The point of the homework is to highlight _distributed agency_, how some items might connect to others, using Unity's `Event` system. Additionally, the homeworks could be touching on the concept and possibilities of _emergence_.
 
@@ -236,9 +260,9 @@ The point of the homework is to highlight _distributed agency_, how some items m
 
 __prelude__
 
-think of a moment that you had online, in which you had an unexpected encounter online. what made it special? to what extent did you connect with someone? to what extent did you not?
+Think of a moment that you had online, in which you had an unexpected encounter online. What made it special? to what extent did you connect with someone? to what extent did you not?
 
-post your responses on the discourse topic - (upcoming)
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-8-remote-interaction/304)
 
 __topics__
 
@@ -255,13 +279,15 @@ __technical__
 
 __homework__
 
-Do at least two rounds of user testing, with someone from the other section. you can either arrange a zoom or talk about it over google docs.
+Continue making progress on your final project. Make sure that you include at least 10 different objects in total. Include some text UI, set in world space, and think of how you can make it diegetic.
 
 ## 9 - framing and presenting
 
 __prelude__
 
-make progress on your final project.
+Make progress on your final project and report on the results of the user-testing. What aspects of your world transpired? Which aspects went unnoticed? What fixes or changes do you plan on making in response to those findings?
+
+Post the responses on the discourse topic - (link upcoming)
 
 __topics__
 
@@ -283,16 +309,16 @@ Layout a simple `itch.io` page for your build. Think of which elements you can r
 
 __prelude__
 
-finish your final project. upload it to `itch.io`, share the link with pierre and record a video of a walkthrough.
+Put on the finishing touches on your project. Prioritize the remaining elements of your project, and get in touch with James or Pierre in order to address some last issues you might have. Upload the latest version of your project on itch.io.
 
 __topics__
 
-This session will be dedicated to presenting your projects to your classmates, incorporating feedback and perspectives into your virtual space for the program-wide presentations on saturday. We'll also recap the class and discuss potential next steps.
+This session will be dedicated to presenting your projects to your classmates, incorporating feedback and perspectives into your virtual space for the program-wide presentations on Saturday. We'll also recap the class and discuss potential next steps.
 
 __homework__
 
-none
+Finish your final project. Update it on `itch.io`, share the link, video and documentation on the Discussions page (link upcoming) and record a video of a walkthrough.
 
-## final - presentations
+## final - show and tell
 
 Project presentation to the whole program.
