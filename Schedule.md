@@ -281,13 +281,19 @@ __homework__
 
 Continue making progress on your final project. Make sure that you include at least 10 different objects in total. Include some text UI, set in world space, and think of how you can make it diegetic.
 
+Build and upload a version of your project to itch.io. Add your link to the build [here](https://github.com/periode/virtual-worlds/discussions/14). If you feel like your project is in a decent shape, reach out to the other section members, send them your link and have them test it!
+
 ## 9 - framing and presenting
 
 __prelude__
 
-Make progress on your final project and report on the results of the user-testing. What aspects of your world transpired? Which aspects went unnoticed? What fixes or changes do you plan on making in response to those findings?
+Think of how you are going to present your project. What is the name of the museum/world? What is a two-sentence description of the world? Who's speaking? To whom?
 
-Post the responses on the discourse topic - (link upcoming)
+Visually speaking, what are the dominant color palettes? What are some fonts you're interested in? What about one visual which would sum up your world.
+
+Start to think of how you're going to be customizing and laying out your itch.io webpage.
+
+Post your responses to the [discourse post](https://discourse.imany.io/t/vw-9-framing-and-presenting/306)
 
 __topics__
 
