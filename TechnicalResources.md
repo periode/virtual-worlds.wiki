@@ -24,6 +24,19 @@ This page includes videos and articles related to technical matters. Feel free t
   - [Using Graphics](https://docs.unity3d.com/Manual/webgl-graphics.html)
   - [Using Audio](https://docs.unity3d.com/Manual/webgl-audio.html)
 
+## Itch.io
+
+- [Designing your page](https://itch.io/docs/creators/design) - To open up the interactive theme editor, go to your project page and click `Edit Theme`.
+- [Customize the CSS](https://itch.io/docs/creators/css-guide) - More advanced approach to customization
+- Issues with the VideoPlayer component:
+- - If your video doesn't play on the itch.io player, that's likely because you need to set the `Source` value of the `VideoPlayer` component to a `URL`.
+- - In order to generate an accessible URL, you can use GitHub:
+- - - Upload your video to GitHub (using, for instance, the `Upload Files` button)
+- - - Click on the new link to the video you just generated
+- - - A message should appear saying *"Unity cannot display this file"*, and with a *View Raw* link below.
+- - - **Right-click** on the *View Raw* link and select `Copy Link Location` or `Copy Link Address`.
+- - - Paste it inside the URL field of the `VideoPlayer` component in Unity. It should start with `https://raw.githubusercontent.com/....`
+
 ## Moving and looking around
 
 - [Brackey's tutorial](https://www.youtube.com/watch?v=_QajrabyTJc)
