@@ -30,12 +30,7 @@ This page includes videos and articles related to technical matters. Feel free t
 - [Customize the CSS](https://itch.io/docs/creators/css-guide) - More advanced approach to customization
 - Issues with the VideoPlayer component:
 - - If your video doesn't play on the itch.io player, that's likely because you need to set the `Source` value of the `VideoPlayer` component to a `URL`.
-- - In order to generate an accessible URL, you can use GitHub:
-- - - Upload your video to GitHub (using, for instance, the `Upload Files` button)
-- - - Click on the new link to the video you just generated
-- - - A message should appear saying *"Unity cannot display this file"*, and with a *View Raw* link below.
-- - - **Right-click** on the *View Raw* link and select `Copy Link Location` or `Copy Link Address`.
-- - - Paste it inside the URL field of the `VideoPlayer` component in Unity. It should start with `https://raw.githubusercontent.com/....`
+- - In order to generate an accessible URL, you can use `StreamingAssets`, by following the link [here](https://stackoverflow.com/questions/54856356/webgl-unity-build-wont-play-video).
 
 ## Moving and looking around
 
