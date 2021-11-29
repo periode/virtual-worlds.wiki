@@ -2,15 +2,15 @@
 
   - [1 - introduction](#1---introduction)
   - [2 - ways of worldmaking](#2---ways-of-worldmaking)
-  - [3 - environmental storytelling](#3---environmental-storytelling)
-  - [4 - responsive spaces](#4---responsive-spaces)
-  - [5 - design approaches](#5---design-approaches)
-  - [6 - idea presentation](#6---idea-presentation)
-  - [7 - procedural rhetoric](#7---procedural-rhetoric)
+  - [3 - ideas presentations](#3---ideas-presentation)
+  - [4 - environmental storytellying](#4---environmental-storytelling)
+  - [5 - responsive spaces](#5---responsive-spaces)
+  - [6 - procedural rhetoric 1](#6---procedural-rhetoric-1)
+  - [7 - procedural rhetoric 2](#7---procedural-rhetoric-2)
   - [8 - network embrace](#8---network-embrace)
   - [9 - framing and presenting](#9---framing-and-presenting)
-  - [10 - testing and feedback](#10---testing-and-feedback)
-  - [final - presentations](#final---presentations)
+  - [10 - class presentations](#10---class-presentations)
+  - [final - show and tell](#final---show-and-tell)
 
 ---
 
@@ -19,10 +19,7 @@
 __prelude__
 
 - read a couple of the sections from italo calvino's [invisible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf). pick one or two and write down why you liked it, highlighting the *main idea* of the city, and how it's concretely manifested (in its architecture, practices, location, social groups, etc.).
-
-post your responses on [the discourse topic](https://discourse.imany.io/t/vw-prelude-1-invisible-cities/285)
-
-- install [Unity](https://unity3d.com/get-unity/download) through the Unity Hub. I will be using version 2020.1.6, but you can choose any of the 2021 versions.
+- post your responses on [the discourse topic](https://discourse.imany.io/t/vw-prelude-1-invisible-cities/285)
 
 __topics__
 
