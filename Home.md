@@ -25,7 +25,7 @@ all technical questions should preferably be asked on [discourse](https://discou
 
 all other questions (practical, conceptual, assignments, etc.) should preferably be asked on [discord](https://discord.com/channels/722180563301302292/722193011425017866), on the `#virtual-worlds` channel.
 
-as for office hours, Pierre holds them everyday from 10:00am to 12:00pm CET, and you can book them on the [appointment page](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg). the office hour meeting room is [here](https://nyu.zoom.us/j/3474589804).
+as for office hours, Pierre holds them *every other day* (when there's no Conversations class) from 10:00am to 12:00pm CET, and you can book them on the [appointment page](https://calendar.google.com/calendar/u/0/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg). the office hour meeting room is [here](https://nyu.zoom.us/j/3474589804).
 
 Enrique's office hours are tbd.
 
