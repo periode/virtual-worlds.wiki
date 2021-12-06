@@ -16,6 +16,7 @@ This page includes videos and articles related to technical matters. Feel free t
 
 ## Additional tutorials
 
+- [Aidan's LowRes Unity workshops](https://drive.google.com/drive/u/1/folders/1vbeZkJUSDC_qFWjgizpOpSAyLSwsYzVh) - recordings of aidan's unity workshops during fall 2021.
 - [Unity Learn](https://learn.unity.com/) - official unity tutorials
 - [Unity Learn - Lights](https://learn.unity.com/tutorial/introduction-to-lighting-and-rendering#5c7f8528edbc2a002053b532)
 - [Unity Learn - UI](https://learn.unity.com/tutorial/ui-components)
