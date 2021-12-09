@@ -190,7 +190,7 @@ The point of the homework is to think of _subtle_ interactions, interactions of 
 
 __prelude__
 
-Layout the spatial environment of your world. Think of the narrative development: where does the visitor start, where do they go? Think of the overall mood of the space: what is the scale of the world, the color of the light, the skybox?
+Consider the spatio-temporal layout of your world. Think of the narrative development: where does the visitor start, where do they go? Think of the overall mood of the space: what is the scale of the world, the color of the light, the skybox?
 
 Build the result to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8) and upload it to itch.io.
 
@@ -222,6 +222,8 @@ During this process, which assets do you realize are missing? Will you create th
 __prelude__
 
 Think of a moment that you had online, in which you had an unexpected encounter with either an individual, or a content, synchronously or asynchronously. What made it special? to what extent did you connect with somiteone? to what extent did you not?
+
+How could you imagine having a networked experience in your virtual world? How would the experience differ with multiple visitors?
 
 post your responses on [the discourse topic](https://discourse.imany.io/t/vw-8-remote-interaction/304)
 
