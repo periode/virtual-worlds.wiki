@@ -9,6 +9,7 @@
 - [technical resources](Technical-Resources)
 - [conceptual resources](Conceptual-Resources)
 - [class assets](https://drive.google.com/drive/u/1/folders/193r6mn2oLRQKAQEU0hduBzM5Quedqw2t)
+- [class recordings](https://docs.google.com/document/d/1RY7V0DeFwn1oZ6rGwQgF-enzoxP73V3f0WKg6rtCwxY/edit?usp=sharing)
 
 ## before the course
 
