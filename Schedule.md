@@ -111,7 +111,7 @@ __prelude__
 
 Which virtual world are you deciding to work on? Post it on the discourse topic, along with the names of all people working on it, and any notable changes you've decided on.
 
-post your responses on the [discourse topic](https://discourse.imany.io/t/vw-prelude-3-museum-actions/298)
+post your responses on the [discourse topic](https://discourse.imany.io/t/vw-2021-prelude-4/388)
 
 __topics__
 
