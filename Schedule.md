@@ -87,7 +87,7 @@ Think about how you explain the evolution of the situation between now and 500 y
 
 Think about some of the second and third order consequences of your proposed world? How would people, organizations and environments react and adapt to it? How would they react and adapt to those adaptations and reactions?
 
-post your responses on [the discourse topic](https://discourse.imany.io/t/vw-prelude-3-environmental-storytelling/294)
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-3/387)
 
 __topics__
 
