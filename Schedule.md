@@ -47,7 +47,7 @@ __prelude__
 
 Think of a story from your respective communities: which are the dominant narratives, the one that seem obvious, and that everyone usually mentions casually? which are the hidden ones, the ones that you're don't hear about so often? what are some exhibits that one could show in order to support the hidden narratives?
 
-[post your responses on the discourse topic](https://discourse.imany.io/t/vw-prelude-2-hidden-narratives/293)
+[post your responses on the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-2/386)
 
 Read [Geoff Mulgan - The Imaginary Crisis](https://github.com/periode/virtual-worlds/blob/main/resources/readings/mulgan_the_imaginary_crisis_web.pdf)
 
