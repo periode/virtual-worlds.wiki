@@ -194,7 +194,7 @@ Consider the spatio-temporal layout of your world. Think of the narrative develo
 
 Build the result to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8) and upload it to itch.io.
 
-Post screenshots and the links to the build on [the discourse topic](https://discourse.imany.io/t/vw-7-spatial-layout-and-itch-io-links/303)
+Post screenshots and the links to the build on [the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-5/390)
 
 __topics__
 
@@ -225,7 +225,7 @@ Think of a moment that you had online, in which you had an unexpected encounter 
 
 How could you imagine having a networked experience in your virtual world? How would the experience differ with multiple visitors?
 
-post your responses on [the discourse topic](https://discourse.imany.io/t/vw-8-remote-interaction/304)
+post your responses on [the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-6/389)
 
 __topics__
 
@@ -255,7 +255,7 @@ Visually speaking, what are the dominant color palettes? What are some fonts you
 
 Start to think of how you're going to be customizing and laying out your itch.io webpage.
 
-Post your responses to the [discourse post](https://discourse.imany.io/t/vw-9-framing-and-presenting/306)
+Post your responses to the [discourse post](https://discourse.imany.io/t/vw-2021-prelude-7/391)
 
 __topics__
 
