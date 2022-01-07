@@ -100,10 +100,11 @@ __technical__
 
 __homework__
 
-The point of the homework is to think about expressive spaces (spaces that are based around an idea, around a concept, a symbol), as well as about game objects, movement, manipulations in unity, and moving around, camera, etc. Depending on the idea/concept/symbol/emotion you choose, think of how big the rooms should be, how they relate to each other, what colors are the walls, whether you can see outside, whether you can access them easily, etc.
+The point of the homework is to think about expressive spaces (spaces that are based around a concept such as love, community, pollution, progress). Depending on the idea/concept/symbol/emotion you choose, think of how big the rooms should be, how they relate to each other, what colors/textures are the walls, whether you can see outside, whether you can access them easily or if it's a long journey, etc.
 
-- (normal) build a 3D environment using only primitive game objects, building at least 3 different "rooms"
-- (extra) create a prefab from a group of parented GameObjects representing a "pattern" of the chosen idea/concept, and instantiate them across the space.
+- (normal) build a 3D environment with three rooms using only primitive game objects, lights and textures
+- (extra) integrate external 3D models (objects, buildings or scenery, but no pictures or videos) in each room
+- (extra extra) create each room as a separate unity scene, and use `SceneManagement.LoadScene()` to switch between each.
 
 ## 4 - environmental storytelling
 
