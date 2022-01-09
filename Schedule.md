@@ -131,10 +131,10 @@ __technical__
 
 __homework__
 
-The point of the homework is to focus on spatial interactivity and scenography: movement as a trigger and light/animation as a means of attention/persuasion.
+Integrate narrative elements in your space by using UI elements, and make some of them interactive (using, for instance, buttons, text fields or checkboxes)
 
-- (normal) add one trigger to change the lighting of the scene/of an element of the scene. try to trigger emotions with light: is it dramatic? cozy? industrial?
-- (extra) use additional Unity lighting elements (skybox, global illumination, environmental probes, camera post-processing) to further support your desired atmosphere.
+- (normal) add some images and texts as UI in World Space; make one of them interactive by adding a button in world space
+- (extra) add UI elements in screen space. think of how you can make them narratively relevant. add a UI element which allows the visitor to interact not just with other UI elements, but with non-UI game object(s).
 
 ## 5 - responsive spaces
 
