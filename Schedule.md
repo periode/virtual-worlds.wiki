@@ -133,8 +133,10 @@ __homework__
 
 Integrate narrative elements in your space by using UI elements, and make some of them interactive (using, for instance, buttons, text fields or checkboxes)
 
-- (normal) add some images and texts as UI in World Space; make one of them interactive by adding a button in world space
+- (normal) add some images and texts as UI in World Space; make one of them interactive by adding a button in world space. You are expected to change the default fonts, colors and background-images that Unity provides.
 - (extra) add UI elements in screen space. think of how you can make them narratively relevant. add a UI element which allows the visitor to interact not just with other UI elements, but with non-UI game object(s).
+
+post a video of your work on the [discussion](https://github.com/periode/virtual-worlds/discussions/11)
 
 ## 5 - responsive spaces
 
@@ -157,12 +159,13 @@ __technical__
 
 __homework__
 
-The homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it through UI element. Some examples of worldviews-as-interface include [it is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/), [windows 93](https://www.windows93.net), or [papers, please](https://www.youtube.com/watch?v=TDD5OOAcTUg).
+The homework is to make a world spatially reactive by adding triggers and colliders as a means for interaction. Think of how these reactions can happen over space, over time, affect one element or multiple elements, affect the player or the world.
 
-- (normal) use images and texts and buttons, both  in world space and in screen space. you are expected to change the default fonts, colors and background-images that Unity provides.
-- (extra) use additional interaction elements (scrollbars, dropdowns, toggles)
+- (normal) add one trigger and one collider, affecting sound and lights
+- (extra) add multiple triggers and colliders, creating a game object, affecting a game object, and affecting UI displays.
 
-post a video of your work on the [discussion](https://github.com/periode/virtual-worlds/discussions/11)
+post a video of your work on the [discussion](https://github.com/periode/virtual-worlds/discussions/10)
+
 
 ## 6 - procedural rhetoric 1
 
