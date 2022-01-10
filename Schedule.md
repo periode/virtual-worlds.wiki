@@ -157,10 +157,12 @@ __technical__
 
 __homework__
 
-The homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it exclusively through UI elements (no other gameobject than a flat plane, screen space UI and world space UI), in a roughly interactive digital collage. Some examples of worldviews-as-interface include [it is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/), [windows 93](https://www.windows93.net), or [papers, please](https://www.youtube.com/watch?v=TDD5OOAcTUg).
+The homework is to come up with an alternative worldview (based on design exercise during class), and then to implement it through UI element. Some examples of worldviews-as-interface include [it is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/), [windows 93](https://www.windows93.net), or [papers, please](https://www.youtube.com/watch?v=TDD5OOAcTUg).
 
-- (normal) use images and texts and buttons. you are expected to change the default fonts, colors and background-images that Unity provides.
+- (normal) use images and texts and buttons, both  in world space and in screen space. you are expected to change the default fonts, colors and background-images that Unity provides.
 - (extra) use additional interaction elements (scrollbars, dropdowns, toggles)
+
+post a video of your work on the [discussion](https://github.com/periode/virtual-worlds/discussions/11)
 
 ## 6 - procedural rhetoric 1
 
