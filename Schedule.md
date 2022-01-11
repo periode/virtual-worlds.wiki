@@ -187,10 +187,11 @@ __technical__
 
 __homework - technical__
 
-The point of the homework is to think of _subtle_ interactions, interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project. Additionally, think of what it means to *look at* something, whether it's inspecting, inquiring, staring, reacting, etc. Finally, *build your project to WebGL* and upload it to [itch.io](https://itch.io) to get familiar with the build process.
+The point of the homework is to think of interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project. Additionally, think of what it means to *look at* something, whether it's inspecting, inquiring, staring, reacting, etc.
 
-- (normal) one raycasting which allows you to change the state/behaviour/appearance of a game object at a distance.
-- (extra) one raycasting which allows you to create a mark on another game object (graffiti, signature, sticker, etc.).
+- (normal) one raycasting which allows you to change the state/behaviour/appearance of a game object at a distance, when you look at it.
+- (extra) one raycasting combined with one click or key input to trigger a behaviour in another object
+- (extra extra) one raycasting which allows you to create a mark on another game object (graffiti, signature, sticker, etc.).
 
 ## 7 - procedural rhetoric 2
 
