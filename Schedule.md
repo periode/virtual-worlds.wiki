@@ -218,11 +218,12 @@ __technical__
 
 __homework - final project__
 
-Start laying out the media elements you will need to communicate your virtual worlds.
+Plan the development of your final project over the next days. Who is doing what? When? You can use a spreadsheet, a kanban board or a shared document to keep track of things that:
+- need to be done
+- are being done
+- have been done
 
-Where do you put images, text, [videos](https://docs.unity3d.com/Manual/class-VideoPlayer.html) and 3D objects? How are they grouped together to make sense? How are these groups representing some key aspects of the world the visitor is in?
-
-During this process, which assets do you realize are missing? Will you create them yourself, or find them online?
+Come ready to share it in class.
 
 ## 8 - network embrace
 
