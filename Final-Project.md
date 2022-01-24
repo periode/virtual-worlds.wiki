@@ -40,8 +40,8 @@ Your pass/fail grade for the final project will depend on the following rubrics
 
 ## Submission process
 
-Your final submission will include three components, all shared in the `Final Projects` folder of the [class google drive](https://drive.google.com/drive/u/1/folders/193r6mn2oLRQKAQEU0hduBzM5Quedqw2t).
+Your final submission will include three components, which should all be shared by adding the instructor through [Github Collaboration](https://github.com/periode/augmenting-gallery/wiki/Collaborating-with-Unity).
 
-- the **source code** of your Unity project, as a `.zip` file.
-- a **video recording** of your virtual world, acintg as a documentation.
-- a **short write-up** including your intent, your process and your conclusions on the making of your project.
+- the **source code** of your Unity project, included by default.
+- a **video recording** of your virtual world, acting as a documentation.
+- a **short write-up** including your intent, your process and your conclusions on the making of your project, as well as __a itch.io__ URL.
