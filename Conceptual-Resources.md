@@ -69,6 +69,7 @@ This page includes readings, projects and inspirations. Feel free to add more by
 - [Jose Luis Borges - Fictions](https://posthegemony.files.wordpress.com/2013/02/borges_collected-fictions.pdf), particularly *The garden of forking paths*, *Tlön, Uqbar, Orbis Tertius* and *The Library of Babel*.
 - [Italo Cavlino - Invisble Cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf))
 - [Black Mirror](https://en.wikipedia.org/wiki/Black_Mirror)
+- [The Aftermath Atlas](http://richardacarter.com/the-aftermath-atlas/), speculative fiction from a drone perspective.
 
 # Projects
 
