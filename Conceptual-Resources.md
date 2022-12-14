@@ -72,10 +72,11 @@ This page includes readings, projects and inspirations. Feel free to add more by
 
 # Projects
 
-- [Mimi Onuoha - Missing Datasets](https://mimionuoha.com/the-library-of-missing-datasets-v-20)
-- [Tega Brain and Sam Lavigne - New York Appartment](https://lav.io/projects/new-york-apartment/)
-- [The Fullbright Company - Gone Home](https://gonehome.game/)
-- [This is Ours](https://www.thisisours.us/)
-- [Hito Steyerl - Actual Reality OS](https://www.serpentinegalleries.org/whats-on/hito-steyerl-actual-reality-os/)
-- [Pippin Barr - It is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/)
-- [Pedro Sanches - Virtual Space Thesis](http://avirtualspace.xyz/)
+- [Mimi Onuoha - Missing Datasets](https://mimionuoha.com/the-library-of-missing-datasets-v-20), data storytelling.
+- [Tega Brain and Sam Lavigne - New York Appartment](https://lav.io/projects/new-york-apartment/), speculative 3D apartment, result of a crazy _what if?_
+- [The Fullbright Company - Gone Home](https://gonehome.game/), canonical example of architectural storytelling.
+- [This is Ours](https://www.thisisours.us/), a speculative artefact from a world where yuppies and nationalists meet.
+- [Hito Steyerl - Actual Reality OS](https://www.serpentinegalleries.org/whats-on/hito-steyerl-actual-reality-os/), overlaying of digital and physical realities.
+- [Pippin Barr - It is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/), the interface as a performative tool.
+- [Pedro Sanches - Virtual Space Thesis](http://avirtualspace.xyz/), laying out a story through architectural space.
+- [After Progress](https://www.afterprogress.com/about), online exhibition about speculative fiction.
