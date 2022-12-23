@@ -81,3 +81,5 @@ This page includes readings, projects and inspirations. Feel free to add more by
 - [Pippin Barr - It is as if you were doing work](https://pippinbarr.github.io/itisasifyouweredoingwork/), the interface as a performative tool.
 - [Pedro Sanches - Virtual Space Thesis](http://avirtualspace.xyz/), laying out a story through architectural space.
 - [After Progress](https://www.afterprogress.com/about), online exhibition about speculative fiction.
+- [Everything Will Be Fine](https://www.everythingfine.org/), a speculative future exhibition by [Tactical Tech](https://tacticaltech.org/).
+- [What The Future Wants](https://theglassroom.org/youth/), an interactive project about youth's desires for tomorrow.
