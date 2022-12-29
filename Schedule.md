@@ -19,7 +19,7 @@
 __prelude__
 
 - read a couple of the sections from italo calvino's [invisible cities](https://github.com/periode/virtual-worlds/blob/main/resources/readings/calvino_invisible_cities.pdf). pick one or two and write down why you liked it, highlighting the *main idea* of the city, and how it's concretely manifested (in its architecture, practices, location, social groups, etc.).
-- post your responses on [the discourse topic](https://discourse.imany.io/t/vw-prelude-1-invisible-cities/285)
+- post your responses on [the discussions page](https://github.com/periode/virtual-worlds/discussions/15)
 
 __topics__
 
@@ -45,11 +45,10 @@ Get up and running in Unity. Start by having a flat plane and a camera that allo
 
 __prelude__
 
-Think of a story from your respective communities: which are the dominant narratives, the one that seem obvious, and that everyone usually mentions casually? which are the hidden ones, the ones that you're don't hear about so often? what are some exhibits that one could show in order to support the hidden narratives?
+Pick a theme for a science fiction novella (e.g. nature, work, communication, love, transport, etc.).     Pick a technique from Wikipedia's [Future Techniques](https://en.wikipedia.org/wiki/Futures_techniques). 
+Briefly explain how the technique works in your own terms (perhaps doing some additional research). Apply the technique to your theme, exploring how it could make your story develop.
 
-[post your responses on the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-2/386)
-
-Read [Geoff Mulgan - The Imaginary Crisis](https://github.com/periode/virtual-worlds/blob/main/resources/readings/mulgan_the_imaginary_crisis_web.pdf)
+[post your responses on the discussions page](https://github.com/periode/virtual-worlds/discussions/16)
 
 __topics__
 
@@ -83,11 +82,11 @@ Start sketching out ideas for your [final assignment](https://github.com/periode
 
 Think about how the future world differs from the current state of things: how is it differently weighed? is anything added or removed from it? are some things combined or split apart?
 
-Think about how you explain the evolution of the situation between now and 500 years later? What are some of the landmarks? Some of the dramatic changes? What are some of the slower developments?
+Think about how you explain the evolution of the situation between now and 10, 200, 500 years later? What are some of the landmarks? Some of the dramatic changes? What are some of the slower developments?
 
 Think about some of the second and third order consequences of your proposed world? How would people, organizations and environments react and adapt to it? How would they react and adapt to those adaptations and reactions?
 
-post your responses on [the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-3/387)
+Post your responses on [the discussions page](https://github.com/periode/virtual-worlds/discussions/17)
 
 __topics__
 
@@ -112,7 +111,7 @@ __prelude__
 
 Which virtual world are you deciding to work on? Post it on the discourse topic, along with the names of all people working on it, and any notable changes you've decided on.
 
-post your responses on the [discourse topic](https://discourse.imany.io/t/vw-2021-prelude-4/388)
+post your responses on the [discussions page](https://github.com/periode/virtual-worlds/discussions/19)
 
 __topics__
 
@@ -171,7 +170,11 @@ post a video of your work on the [discussion](https://github.com/periode/virtual
 
 __prelude__
 
-read [the rhetoric of video games](https://github.com/periode/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf)
+Describe an action that you've taken in your life that was very symbolic? What happened? What was the context? What did you do?
+
+Describe the main actions that the visitor can take your world. How does it happen? What does it do, and what does it change? What is the symbolic load of the interaction?
+
+Post your responses on the [discussions page](https://github.com/periode/virtual-worlds/discussions/20).
 
 __topics__
 
@@ -193,15 +196,15 @@ The point of the homework is to think of interactions of the gaze, at a distance
 - (extra) one raycasting combined with one click or key input to trigger a behaviour in another object
 - (extra extra) one raycasting which allows you to create a mark on another game object (graffiti, signature, sticker, etc.).
 
+Build the result to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8) and upload it to itch.io.
+
 ## 7 - procedural rhetoric 2
 
 __prelude__
 
 Consider the spatio-temporal layout of your world. Think of the narrative development: where does the visitor start, where do they go? Think of the overall mood of the space: what is the scale of the world, the color of the light, the skybox?
 
-Build the result to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8) and upload it to itch.io.
-
-Post screenshots and the links to the build on [the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-5/390)
+Post your asnwers on [the discssuions page](https://github.com/periode/virtual-worlds/discussions/21)
 
 __topics__
 
@@ -229,11 +232,9 @@ Come ready to share it in class.
 
 __prelude__
 
-Think of a moment that you had online, in which you had an unexpected encounter with either an individual, or a content, synchronously or asynchronously. What made it special? to what extent did you connect with somiteone? to what extent did you not?
-
 How could you imagine having a networked experience in your virtual world? How would the experience differ with multiple visitors?
 
-post your responses on [the discourse topic](https://discourse.imany.io/t/vw-2021-prelude-6/389)
+post your responses on [the discussions page](https://github.com/periode/virtual-worlds/discussions/23)
 
 __topics__
 
@@ -263,7 +264,7 @@ Visually speaking, what are the dominant color palettes? What are some fonts you
 
 Start to think of how you're going to be customizing and laying out your itch.io webpage.
 
-Post your responses to the [discourse post](https://discourse.imany.io/t/vw-2021-prelude-7/391)
+Post your responses to the [discussions page](https://github.com/periode/virtual-worlds/discussions/24)
 
 __topics__
 
@@ -286,7 +287,7 @@ Layout a simple `itch.io` page for your build. Think of which elements you can r
 
 __prelude__
 
-Put on the finishing touches on your project. Prioritize the remaining elements of your project, and get in touch with Enrique or Pierre in order to address some last issues you might have. Upload the latest version of your project on itch.io.
+none
 
 __topics__
 
