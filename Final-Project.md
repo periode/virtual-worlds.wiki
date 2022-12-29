@@ -2,7 +2,7 @@
 
 ## Description
 
-Your final project will be a virtual exhibition about a possible world, with a clear and strong message based on social imagination. Such a message can appear through different media (images, audio, videos, text, models), through scenography (architecture, lighting, perspective), and through procedures (interactions, triggers and animations).
+Your final project will be an explorable world, with a clear theme and non-linear delivery. Such a theme will be communicated through different media (images, audio, videos, text, models), through scenography (architecture, lighting, perspective), and through procedures (interactions, triggers and animations).
 
 The evaluation of the quality of the project will concern three phases:
 
