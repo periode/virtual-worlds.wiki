@@ -2,6 +2,10 @@ This page includes videos and articles related to technical matters. Feel free t
 
 # Unity
 
+## Getting started
+
+You can install Unity with the [Unity Hub](https://unity.com/download), and the recommended version is __2021.3.15f1__. You will also need to create a free account, and can apply for the [Student Plan](https://unity.com/products/unity-student) (the Personal Plan works just as well).
+
 ## Class videos
 
 - [youtube playlist](https://www.youtube.com/playlist?list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q)
