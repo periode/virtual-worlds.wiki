@@ -36,10 +36,10 @@ __technical__
 
 __homework__
 
-Get up and running in Unity. Start by having a flat plane and a camera that allows you to move around. You will need to parent the main camera to a GameObject, and then add a script on that GameObject which will make the GameObject move and look around.
+Get up and running in Unity. Start by having a flat plane, some basic GameObjects and a camera that allows you to move around. You will need to parent the main camera to a GameObject, and then add a script on that GameObject which will make the GameObject move and look around.
 
-- (normal) be able to move up, down, right, left and rotate around. Use `Transform.Translate()` for movement and `Transform.RotateAround()` for rotation.
-- (extra) add a camera control with the mouse, and use a [`CharacterController`](https://docs.unity3d.com/Manual/class-CharacterController.html) component and the corresponding [`CharacterController.Move()`](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) function for more realistic movement.
+- (normal) be able to move up, down, right, left by using a [`CharacterController`](https://docs.unity3d.com/Manual/class-CharacterController.html) component and the corresponding [`CharacterController.Move()`](https://docs.unity3d.com/ScriptReference/CharacterController.Move.html) function for more realistic movement. Add a camera control with the mouse, by making the Camera a child of the player.
+- (extra) organize the layout of your scene with just basic gameobjects, but try to convey a certain feeling: think about the number of objects, their scale, their orientation, their density, etc.
 
 ## 2 - ways of worldmaking
 
