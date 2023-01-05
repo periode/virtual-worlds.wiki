@@ -78,7 +78,7 @@ The point of the homework is to focus on gathering media elements, building on t
 
 __prelude__
 
-Start sketching out ideas for your [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment): what kind of future would you like to represent? What technological, political, economic and cultural changes will your project document? Gather some visual references for how the world would look like, and outline some interactions that you would like to implement in order to communicate your point to the visitors of that world.
+Start sketching out ideas for your [final assignment](https://github.com/periode/virtual-worlds/wiki/FinalAssignment): what kind of possbile future world would you like to represent? What technological, political, economic and cultural changes will your project document? Gather some visual references for how the world would look like, and outline some interactions that you would like to implement in order to communicate your point to the visitors of that world.
 
 Think about how the future world differs from the current state of things: how is it differently weighed? is anything added or removed from it? are some things combined or split apart?
 
