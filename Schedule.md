@@ -69,7 +69,7 @@ __technical__
 
 __homework__
 
-The point of the homework is to focus on gathering media elements, building on the concept of visual literacy. Start by gathering media elements (images, sounds, 3d models, videos) related to your hidden narrative discussed in class. Then, lay them out in Unity using Sprites, Objects, VideoPlayer components and AudioSource components such that they can be inspected by walking around with your character controller made in your previous homework.
+The point of the homework is to focus on gathering media elements, building on the concept of visual literacy. Start by gathering media elements (images, sounds, 3d models, videos) related to a particular __theme__, represented by particular __objects__. Then, lay them out in Unity using Sprites, Objects, VideoPlayer components and AudioSource components such that they can be inspected by walking around with your character controller made in your previous homework.
 
 - (normal) add images as sprites, 3d models and sounds.
 - (extra) add multiple sounds, pipe them into unity's audio mixer to fine tune a soundscape. include one image that you've modified with Photoshop to create a "fake evidence".
