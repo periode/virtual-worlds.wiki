@@ -99,11 +99,11 @@ __technical__
 
 __homework__
 
-The point of the homework is to think about expressive spaces (spaces that are based around a concept such as love, community, pollution, progress). Depending on the idea/concept/symbol/emotion you choose, think of how big the rooms should be, how they relate to each other, what colors/textures are the walls, whether you can see outside, whether you can access them easily or if it's a long journey, etc.
+The point of the homework is to sketch out a prototype of your final project in unity. Think about how it relates to your prelude, how you describe your world. Is there anything that you are testing in particular, places, perspectives?. Keep in mind __the theme__, __the mood__ and __the objects__ that constitute your world.
 
-- (normal) build a 3D environment with three rooms using only primitive game objects, lights and textures
-- (extra) integrate external 3D models (objects, buildings or scenery, but no pictures or videos) in each room
-- (extra extra) create each room as a separate unity scene, and use `SceneManagement.LoadScene()` to switch between each.
+- (normal) use 3d models, images and sounds
+- (extra) use multiple lighting
+- (extra) [set up plastic SCM](https://unity.com/support-services/redeem/plastic-scm) to collaborate with your group members.
 
 ## 4 - environmental storytelling
 
