@@ -141,20 +141,18 @@ post a video of your work on the [discussion](https://github.com/periode/virtual
 
 __prelude__
 
-none
+make progress on your final project!
 
 __topics__
 
-This session will survey how spaces communicate concepts in the traditions of installation art, exhibition design and architecture. This will provide us with a more theoretical and historical overview of attempts at manifesting ideas through constructions. A special emphasis will be on the interactive components of these works.
+This session will survey how spaces communicate concepts in the traditions of installation art, exhibition design and architecture. This will provide us with a more theoretical and historical overview of attempts at manifesting ideas through constructions. A special emphasis will be on the interactive components of these works. The second part of the class will focus on how do we integrate interfaces in space.
 
 - diegetic interfaces
-- ideas presentation
 
 __technical__
 
 - Advanced scripting
 - UI - Advanced
-- Unity Collab
 
 __homework__
 
