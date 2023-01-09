@@ -130,10 +130,10 @@ __technical__
 
 __homework__
 
-Integrate narrative elements in your space by using UI elements, and make some of them interactive (using, for instance, buttons, text fields or checkboxes)
+Integrate narrative and/or interactive elements in your space by using UI elements (e.g. button, checkbox).
 
 - (normal) add some images and texts as UI in World Space; make one of them interactive by adding a button in world space. You are expected to change the default fonts, colors and background-images that Unity provides.
-- (extra) add UI elements in screen space. think of how you can make them narratively relevant. add a UI element which allows the visitor to interact not just with other UI elements, but with non-UI game object(s).
+- (extra) add interactive UI elements (button, checkbox), which allow the visitor to interact not just with other UI elements, but with non-UI game object(s). think of how you can make them narratively relevant.
 
 post a video of your work on the [discussion](https://github.com/periode/virtual-worlds/discussions/11)
 
