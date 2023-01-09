@@ -44,6 +44,10 @@ You can install Unity with the [Unity Hub](https://unity.com/download), and the 
 - [Unity Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) - elaborate camera rig
   - [Video Tutorial](https://www.youtube.com/watch?v=_QajrabyTJc)
 
+## Collaborating online
+
+- [Setting up Plastic SCM](https://unity.com/support-services/redeem/plastic-scm)
+
 # Additional Software
 
 - [Basic Sound Editing in Audacity](https://www.youtube.com/watch?v=7LQO9EsCV-U)
