@@ -168,9 +168,7 @@ post a video of your work on the [discussion](https://github.com/periode/virtual
 
 __prelude__
 
-Describe an action that you've taken in your life that was very symbolic? What happened? What was the context? What did you do?
-
-Describe the main actions that the visitor can take your world. How does it happen? What does it do, and what does it change? What is the symbolic load of the interaction?
+Describe the main actions that the visitor can take your world. How does it happen? What does it do, and what does it change? What is the symbolic load of the interaction? Does the interaction affect the visitor, the world, or both? Is there a clear start and end to the interaction arc, or does the visitor only realize the consequences of their actions at the end of the experience?
 
 Post your responses on the [discussions page](https://github.com/periode/virtual-worlds/discussions/20).
 
