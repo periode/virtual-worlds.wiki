@@ -186,13 +186,9 @@ __technical__
 
 __homework - technical__
 
-The point of the homework is to think of interactions of the gaze, at a distance. Implement some raycasting to change the scene layout or elements based on where the player is looking. Feel free to use this homework as a playground for an interaction you want to have in your final project. Additionally, think of what it means to *look at* something, whether it's inspecting, inquiring, staring, reacting, etc.
+Build a simple version of your project to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8), then create an account on [itch.io](https://itch.io/) and upload it there.
 
-- (normal) one raycasting which allows you to change the state/behaviour/appearance of a game object at a distance, when you look at it.
-- (extra) one raycasting combined with one click or key input to trigger a behaviour in another object
-- (extra extra) one raycasting which allows you to create a mark on another game object (graffiti, signature, sticker, etc.).
-
-Build the result to [WebGL](https://www.youtube.com/watch?v=GrhZXEDxrFk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=8) and upload it to itch.io.
+Come ready to share the link in class, or to share any issues you've encountered in uploading it.
 
 ## 7 - procedural rhetoric 2
 
