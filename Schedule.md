@@ -213,18 +213,13 @@ __technical__
 
 __homework - final project__
 
-Plan the development of your final project over the next days. Who is doing what? When? You can use a spreadsheet, a kanban board or a shared document to keep track of things that:
-- need to be done
-- are being done
-- have been done
-
-Come ready to share it in class.
+Make progress on your final project, and come ready to share it in class.
 
 ## 8 - network embrace
 
 __prelude__
 
-How could you imagine having a networked experience in your virtual world? How would the experience differ with multiple visitors?
+How could you imagine having a networked experience in your virtual world? How would the experience differ with multiple visitors? What kinds of data sources could you get networked information from?
 
 post your responses on [the discussions page](https://github.com/periode/virtual-worlds/discussions/23)
 
@@ -244,7 +239,9 @@ __homework__
 
 Continue making progress on your final project.
 
-Build and upload a version of your project to itch.io. Add your link to the build [here](https://github.com/periode/virtual-worlds/discussions/14). If you feel like your project is in a decent shape, reach out to the other section members, send them your link and have them test it!
+Build and upload a version of your project to itch.io. Add your link to the build [here](https://github.com/periode/virtual-worlds/discussions/14). 
+
+Add a title to your world, as well as a short description.
 
 ## 9 - framing and presenting
 
