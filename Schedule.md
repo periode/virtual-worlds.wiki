@@ -270,7 +270,10 @@ __technical__
 
 __homework__
 
-Layout a simple `itch.io` page for your build. Think of which elements you can re-use from your 3D world to put them on the 2D space of a webpage, in order to keep it all as coherent as possible.
+- Complete your `itch.io` page with your title, description, and style changes, in order to better reflect your world.
+- Upload a WebGL build. If the WebGL build does not work, you can upload a Windows or MacOS build instead, but it will only be downloadable.
+- Record a video documentation of a visit to your world using [Unity Cinemachine](https://unity.com/unity/features/editor/art-and-design/cinemachine) or [Unity Recorder](https://unitytech.github.io/unity-recorder/manual/index.html#setting-up-recorders)
+- Be ready to present your world in class by (1) introducing what it is and how you made it and (2) sharing some reflections on the process.
 
 ## 10 - class presentations
 
